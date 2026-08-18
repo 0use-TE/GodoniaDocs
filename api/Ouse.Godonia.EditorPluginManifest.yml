@@ -1,0 +1,518 @@
+### YamlMime:ManagedReference
+items:
+- uid: Ouse.Godonia.EditorPluginManifest
+  commentId: T:Ouse.Godonia.EditorPluginManifest
+  id: EditorPluginManifest
+  parent: Ouse.Godonia
+  children:
+  - Ouse.Godonia.EditorPluginManifest.Assembly
+  - Ouse.Godonia.EditorPluginManifest.DockSlot
+  - Ouse.Godonia.EditorPluginManifest.HostName
+  - Ouse.Godonia.EditorPluginManifest.Id
+  - Ouse.Godonia.EditorPluginManifest.PageType
+  - Ouse.Godonia.EditorPluginManifest.Title
+  langs:
+  - csharp
+  - vb
+  name: EditorPluginManifest
+  nameWithType: EditorPluginManifest
+  fullName: Ouse.Godonia.EditorPluginManifest
+  type: Class
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  summary: JSON manifest for an editor plugin page (read from the Godot project, never references plugin types).
+  example: []
+  syntax:
+    content: public sealed class EditorPluginManifest
+    content.vb: Public NotInheritable Class EditorPluginManifest
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: Ouse.Godonia.EditorPluginManifest.Id
+  commentId: P:Ouse.Godonia.EditorPluginManifest.Id
+  id: Id
+  parent: Ouse.Godonia.EditorPluginManifest
+  langs:
+  - csharp
+  - vb
+  name: Id
+  nameWithType: EditorPluginManifest.Id
+  fullName: Ouse.Godonia.EditorPluginManifest.Id
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: >-
+      [JsonPropertyName("id")]
+
+      public string Id { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: >-
+      <JsonPropertyName("id")>
+
+      Public Property Id As String
+  overload: Ouse.Godonia.EditorPluginManifest.Id*
+  attributes:
+  - type: System.Text.Json.Serialization.JsonPropertyNameAttribute
+    ctor: System.Text.Json.Serialization.JsonPropertyNameAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: id
+- uid: Ouse.Godonia.EditorPluginManifest.Assembly
+  commentId: P:Ouse.Godonia.EditorPluginManifest.Assembly
+  id: Assembly
+  parent: Ouse.Godonia.EditorPluginManifest
+  langs:
+  - csharp
+  - vb
+  name: Assembly
+  nameWithType: EditorPluginManifest.Assembly
+  fullName: Ouse.Godonia.EditorPluginManifest.Assembly
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: >-
+      [JsonPropertyName("assembly")]
+
+      public string Assembly { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: >-
+      <JsonPropertyName("assembly")>
+
+      Public Property Assembly As String
+  overload: Ouse.Godonia.EditorPluginManifest.Assembly*
+  attributes:
+  - type: System.Text.Json.Serialization.JsonPropertyNameAttribute
+    ctor: System.Text.Json.Serialization.JsonPropertyNameAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: assembly
+- uid: Ouse.Godonia.EditorPluginManifest.PageType
+  commentId: P:Ouse.Godonia.EditorPluginManifest.PageType
+  id: PageType
+  parent: Ouse.Godonia.EditorPluginManifest
+  langs:
+  - csharp
+  - vb
+  name: PageType
+  nameWithType: EditorPluginManifest.PageType
+  fullName: Ouse.Godonia.EditorPluginManifest.PageType
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: >-
+      [JsonPropertyName("pageType")]
+
+      public string PageType { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: >-
+      <JsonPropertyName("pageType")>
+
+      Public Property PageType As String
+  overload: Ouse.Godonia.EditorPluginManifest.PageType*
+  attributes:
+  - type: System.Text.Json.Serialization.JsonPropertyNameAttribute
+    ctor: System.Text.Json.Serialization.JsonPropertyNameAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: pageType
+- uid: Ouse.Godonia.EditorPluginManifest.Title
+  commentId: P:Ouse.Godonia.EditorPluginManifest.Title
+  id: Title
+  parent: Ouse.Godonia.EditorPluginManifest
+  langs:
+  - csharp
+  - vb
+  name: Title
+  nameWithType: EditorPluginManifest.Title
+  fullName: Ouse.Godonia.EditorPluginManifest.Title
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: >-
+      [JsonPropertyName("title")]
+
+      public string Title { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: >-
+      <JsonPropertyName("title")>
+
+      Public Property Title As String
+  overload: Ouse.Godonia.EditorPluginManifest.Title*
+  attributes:
+  - type: System.Text.Json.Serialization.JsonPropertyNameAttribute
+    ctor: System.Text.Json.Serialization.JsonPropertyNameAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: title
+- uid: Ouse.Godonia.EditorPluginManifest.DockSlot
+  commentId: P:Ouse.Godonia.EditorPluginManifest.DockSlot
+  id: DockSlot
+  parent: Ouse.Godonia.EditorPluginManifest
+  langs:
+  - csharp
+  - vb
+  name: DockSlot
+  nameWithType: EditorPluginManifest.DockSlot
+  fullName: Ouse.Godonia.EditorPluginManifest.DockSlot
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: >-
+      [JsonPropertyName("dockSlot")]
+
+      public string DockSlot { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: >-
+      <JsonPropertyName("dockSlot")>
+
+      Public Property DockSlot As String
+  overload: Ouse.Godonia.EditorPluginManifest.DockSlot*
+  attributes:
+  - type: System.Text.Json.Serialization.JsonPropertyNameAttribute
+    ctor: System.Text.Json.Serialization.JsonPropertyNameAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: dockSlot
+- uid: Ouse.Godonia.EditorPluginManifest.HostName
+  commentId: P:Ouse.Godonia.EditorPluginManifest.HostName
+  id: HostName
+  parent: Ouse.Godonia.EditorPluginManifest
+  langs:
+  - csharp
+  - vb
+  name: HostName
+  nameWithType: EditorPluginManifest.HostName
+  fullName: Ouse.Godonia.EditorPluginManifest.HostName
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: >-
+      [JsonPropertyName("hostName")]
+
+      public string HostName { get; set; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: >-
+      <JsonPropertyName("hostName")>
+
+      Public Property HostName As String
+  overload: Ouse.Godonia.EditorPluginManifest.HostName*
+  attributes:
+  - type: System.Text.Json.Serialization.JsonPropertyNameAttribute
+    ctor: System.Text.Json.Serialization.JsonPropertyNameAttribute.#ctor(System.String)
+    arguments:
+    - type: System.String
+      value: hostName
+references:
+- uid: Ouse.Godonia
+  commentId: N:Ouse.Godonia
+  href: Ouse.html
+  name: Ouse.Godonia
+  nameWithType: Ouse.Godonia
+  fullName: Ouse.Godonia
+  spec.csharp:
+  - uid: Ouse
+    name: Ouse
+    href: Ouse.html
+  - name: .
+  - uid: Ouse.Godonia
+    name: Godonia
+    href: Ouse.Godonia.html
+  spec.vb:
+  - uid: Ouse
+    name: Ouse
+    href: Ouse.html
+  - name: .
+  - uid: Ouse.Godonia
+    name: Godonia
+    href: Ouse.Godonia.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: Ouse.Godonia.EditorPluginManifest.Id*
+  commentId: Overload:Ouse.Godonia.EditorPluginManifest.Id
+  href: Ouse.Godonia.EditorPluginManifest.html#Ouse_Godonia_EditorPluginManifest_Id
+  name: Id
+  nameWithType: EditorPluginManifest.Id
+  fullName: Ouse.Godonia.EditorPluginManifest.Id
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: Ouse.Godonia.EditorPluginManifest.Assembly*
+  commentId: Overload:Ouse.Godonia.EditorPluginManifest.Assembly
+  href: Ouse.Godonia.EditorPluginManifest.html#Ouse_Godonia_EditorPluginManifest_Assembly
+  name: Assembly
+  nameWithType: EditorPluginManifest.Assembly
+  fullName: Ouse.Godonia.EditorPluginManifest.Assembly
+- uid: Ouse.Godonia.EditorPluginManifest.PageType*
+  commentId: Overload:Ouse.Godonia.EditorPluginManifest.PageType
+  href: Ouse.Godonia.EditorPluginManifest.html#Ouse_Godonia_EditorPluginManifest_PageType
+  name: PageType
+  nameWithType: EditorPluginManifest.PageType
+  fullName: Ouse.Godonia.EditorPluginManifest.PageType
+- uid: Ouse.Godonia.EditorPluginManifest.Title*
+  commentId: Overload:Ouse.Godonia.EditorPluginManifest.Title
+  href: Ouse.Godonia.EditorPluginManifest.html#Ouse_Godonia_EditorPluginManifest_Title
+  name: Title
+  nameWithType: EditorPluginManifest.Title
+  fullName: Ouse.Godonia.EditorPluginManifest.Title
+- uid: Ouse.Godonia.EditorPluginManifest.DockSlot*
+  commentId: Overload:Ouse.Godonia.EditorPluginManifest.DockSlot
+  href: Ouse.Godonia.EditorPluginManifest.html#Ouse_Godonia_EditorPluginManifest_DockSlot
+  name: DockSlot
+  nameWithType: EditorPluginManifest.DockSlot
+  fullName: Ouse.Godonia.EditorPluginManifest.DockSlot
+- uid: Ouse.Godonia.EditorPluginManifest.HostName*
+  commentId: Overload:Ouse.Godonia.EditorPluginManifest.HostName
+  href: Ouse.Godonia.EditorPluginManifest.html#Ouse_Godonia_EditorPluginManifest_HostName
+  name: HostName
+  nameWithType: EditorPluginManifest.HostName
+  fullName: Ouse.Godonia.EditorPluginManifest.HostName

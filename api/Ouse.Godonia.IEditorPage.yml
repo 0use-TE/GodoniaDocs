@@ -1,0 +1,184 @@
+### YamlMime:ManagedReference
+items:
+- uid: Ouse.Godonia.IEditorPage
+  commentId: T:Ouse.Godonia.IEditorPage
+  id: IEditorPage
+  parent: Ouse.Godonia
+  children:
+  - Ouse.Godonia.IEditorPage.Create
+  - Ouse.Godonia.IEditorPage.Id
+  - Ouse.Godonia.IEditorPage.Title
+  langs:
+  - csharp
+  - vb
+  name: IEditorPage
+  nameWithType: IEditorPage
+  fullName: Ouse.Godonia.IEditorPage
+  type: Interface
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  summary: >-
+    A plugin page hosted in a collectible ALC. Implement this in a class library that does
+
+    <b>not</b> use Godot.NET.Sdk and must not contain any <code>GodotObject</code> subclass.
+  example: []
+  syntax:
+    content: public interface IEditorPage
+    content.vb: Public Interface IEditorPage
+- uid: Ouse.Godonia.IEditorPage.Id
+  commentId: P:Ouse.Godonia.IEditorPage.Id
+  id: Id
+  parent: Ouse.Godonia.IEditorPage
+  langs:
+  - csharp
+  - vb
+  name: Id
+  nameWithType: IEditorPage.Id
+  fullName: Ouse.Godonia.IEditorPage.Id
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  summary: Stable id matching the plugin manifest.
+  example: []
+  syntax:
+    content: string Id { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: ReadOnly Property Id As String
+  overload: Ouse.Godonia.IEditorPage.Id*
+- uid: Ouse.Godonia.IEditorPage.Title
+  commentId: P:Ouse.Godonia.IEditorPage.Title
+  id: Title
+  parent: Ouse.Godonia.IEditorPage
+  langs:
+  - csharp
+  - vb
+  name: Title
+  nameWithType: IEditorPage.Title
+  fullName: Ouse.Godonia.IEditorPage.Title
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  summary: Dock title.
+  example: []
+  syntax:
+    content: string Title { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: ReadOnly Property Title As String
+  overload: Ouse.Godonia.IEditorPage.Title*
+- uid: Ouse.Godonia.IEditorPage.Create
+  commentId: M:Ouse.Godonia.IEditorPage.Create
+  id: Create
+  parent: Ouse.Godonia.IEditorPage
+  langs:
+  - csharp
+  - vb
+  name: Create()
+  nameWithType: IEditorPage.Create()
+  fullName: Ouse.Godonia.IEditorPage.Create()
+  type: Method
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  summary: Creates a new Avalonia root. Called after each reload.
+  example: []
+  syntax:
+    content: Control Create()
+    return:
+      type: Avalonia.Controls.Control
+    content.vb: Function Create() As Control
+  overload: Ouse.Godonia.IEditorPage.Create*
+references:
+- uid: Ouse.Godonia
+  commentId: N:Ouse.Godonia
+  href: Ouse.html
+  name: Ouse.Godonia
+  nameWithType: Ouse.Godonia
+  fullName: Ouse.Godonia
+  spec.csharp:
+  - uid: Ouse
+    name: Ouse
+    href: Ouse.html
+  - name: .
+  - uid: Ouse.Godonia
+    name: Godonia
+    href: Ouse.Godonia.html
+  spec.vb:
+  - uid: Ouse
+    name: Ouse
+    href: Ouse.html
+  - name: .
+  - uid: Ouse.Godonia
+    name: Godonia
+    href: Ouse.Godonia.html
+- uid: Ouse.Godonia.IEditorPage.Id*
+  commentId: Overload:Ouse.Godonia.IEditorPage.Id
+  href: Ouse.Godonia.IEditorPage.html#Ouse_Godonia_IEditorPage_Id
+  name: Id
+  nameWithType: IEditorPage.Id
+  fullName: Ouse.Godonia.IEditorPage.Id
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: Ouse.Godonia.IEditorPage.Title*
+  commentId: Overload:Ouse.Godonia.IEditorPage.Title
+  href: Ouse.Godonia.IEditorPage.html#Ouse_Godonia_IEditorPage_Title
+  name: Title
+  nameWithType: IEditorPage.Title
+  fullName: Ouse.Godonia.IEditorPage.Title
+- uid: Ouse.Godonia.IEditorPage.Create*
+  commentId: Overload:Ouse.Godonia.IEditorPage.Create
+  href: Ouse.Godonia.IEditorPage.html#Ouse_Godonia_IEditorPage_Create
+  name: Create
+  nameWithType: IEditorPage.Create
+  fullName: Ouse.Godonia.IEditorPage.Create
+- uid: Avalonia.Controls.Control
+  commentId: T:Avalonia.Controls.Control
+  parent: Avalonia.Controls
+  isExternal: true
+  name: Control
+  nameWithType: Control
+  fullName: Avalonia.Controls.Control
+- uid: Avalonia.Controls
+  commentId: N:Avalonia.Controls
+  isExternal: true
+  name: Avalonia.Controls
+  nameWithType: Avalonia.Controls
+  fullName: Avalonia.Controls
+  spec.csharp:
+  - uid: Avalonia
+    name: Avalonia
+    isExternal: true
+  - name: .
+  - uid: Avalonia.Controls
+    name: Controls
+    isExternal: true
+  spec.vb:
+  - uid: Avalonia
+    name: Avalonia
+    isExternal: true
+  - name: .
+  - uid: Avalonia.Controls
+    name: Controls
+    isExternal: true

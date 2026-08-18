@@ -1,0 +1,446 @@
+### YamlMime:ManagedReference
+items:
+- uid: Ouse.Godonia.InstalledEditorPlugin
+  commentId: T:Ouse.Godonia.InstalledEditorPlugin
+  id: InstalledEditorPlugin
+  parent: Ouse.Godonia
+  children:
+  - Ouse.Godonia.InstalledEditorPlugin.DockSlot
+  - Ouse.Godonia.InstalledEditorPlugin.Id
+  - Ouse.Godonia.InstalledEditorPlugin.ManifestPath
+  - Ouse.Godonia.InstalledEditorPlugin.ProjectDir
+  - Ouse.Godonia.InstalledEditorPlugin.ProjectName
+  - Ouse.Godonia.InstalledEditorPlugin.Title
+  langs:
+  - csharp
+  - vb
+  name: InstalledEditorPlugin
+  nameWithType: InstalledEditorPlugin
+  fullName: Ouse.Godonia.InstalledEditorPlugin
+  type: Class
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  summary: A page listed from <code>addons/godonia_new_plugin/pages/*.json</code>.
+  example: []
+  syntax:
+    content: public sealed class InstalledEditorPlugin
+    content.vb: Public NotInheritable Class InstalledEditorPlugin
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: Ouse.Godonia.InstalledEditorPlugin.Id
+  commentId: P:Ouse.Godonia.InstalledEditorPlugin.Id
+  id: Id
+  parent: Ouse.Godonia.InstalledEditorPlugin
+  langs:
+  - csharp
+  - vb
+  name: Id
+  nameWithType: InstalledEditorPlugin.Id
+  fullName: Ouse.Godonia.InstalledEditorPlugin.Id
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public required string Id { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Id As String
+  overload: Ouse.Godonia.InstalledEditorPlugin.Id*
+- uid: Ouse.Godonia.InstalledEditorPlugin.Title
+  commentId: P:Ouse.Godonia.InstalledEditorPlugin.Title
+  id: Title
+  parent: Ouse.Godonia.InstalledEditorPlugin
+  langs:
+  - csharp
+  - vb
+  name: Title
+  nameWithType: InstalledEditorPlugin.Title
+  fullName: Ouse.Godonia.InstalledEditorPlugin.Title
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public required string Title { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Title As String
+  overload: Ouse.Godonia.InstalledEditorPlugin.Title*
+- uid: Ouse.Godonia.InstalledEditorPlugin.DockSlot
+  commentId: P:Ouse.Godonia.InstalledEditorPlugin.DockSlot
+  id: DockSlot
+  parent: Ouse.Godonia.InstalledEditorPlugin
+  langs:
+  - csharp
+  - vb
+  name: DockSlot
+  nameWithType: InstalledEditorPlugin.DockSlot
+  fullName: Ouse.Godonia.InstalledEditorPlugin.DockSlot
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public required string DockSlot { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property DockSlot As String
+  overload: Ouse.Godonia.InstalledEditorPlugin.DockSlot*
+- uid: Ouse.Godonia.InstalledEditorPlugin.ManifestPath
+  commentId: P:Ouse.Godonia.InstalledEditorPlugin.ManifestPath
+  id: ManifestPath
+  parent: Ouse.Godonia.InstalledEditorPlugin
+  langs:
+  - csharp
+  - vb
+  name: ManifestPath
+  nameWithType: InstalledEditorPlugin.ManifestPath
+  fullName: Ouse.Godonia.InstalledEditorPlugin.ManifestPath
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public required string ManifestPath { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property ManifestPath As String
+  overload: Ouse.Godonia.InstalledEditorPlugin.ManifestPath*
+- uid: Ouse.Godonia.InstalledEditorPlugin.ProjectName
+  commentId: P:Ouse.Godonia.InstalledEditorPlugin.ProjectName
+  id: ProjectName
+  parent: Ouse.Godonia.InstalledEditorPlugin
+  langs:
+  - csharp
+  - vb
+  name: ProjectName
+  nameWithType: InstalledEditorPlugin.ProjectName
+  fullName: Ouse.Godonia.InstalledEditorPlugin.ProjectName
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public string? ProjectName { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property ProjectName As String
+  overload: Ouse.Godonia.InstalledEditorPlugin.ProjectName*
+- uid: Ouse.Godonia.InstalledEditorPlugin.ProjectDir
+  commentId: P:Ouse.Godonia.InstalledEditorPlugin.ProjectDir
+  id: ProjectDir
+  parent: Ouse.Godonia.InstalledEditorPlugin
+  langs:
+  - csharp
+  - vb
+  name: ProjectDir
+  nameWithType: InstalledEditorPlugin.ProjectDir
+  fullName: Ouse.Godonia.InstalledEditorPlugin.ProjectDir
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public string? ProjectDir { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property ProjectDir As String
+  overload: Ouse.Godonia.InstalledEditorPlugin.ProjectDir*
+references:
+- uid: Ouse.Godonia
+  commentId: N:Ouse.Godonia
+  href: Ouse.html
+  name: Ouse.Godonia
+  nameWithType: Ouse.Godonia
+  fullName: Ouse.Godonia
+  spec.csharp:
+  - uid: Ouse
+    name: Ouse
+    href: Ouse.html
+  - name: .
+  - uid: Ouse.Godonia
+    name: Godonia
+    href: Ouse.Godonia.html
+  spec.vb:
+  - uid: Ouse
+    name: Ouse
+    href: Ouse.html
+  - name: .
+  - uid: Ouse.Godonia
+    name: Godonia
+    href: Ouse.Godonia.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: Ouse.Godonia.InstalledEditorPlugin.Id*
+  commentId: Overload:Ouse.Godonia.InstalledEditorPlugin.Id
+  href: Ouse.Godonia.InstalledEditorPlugin.html#Ouse_Godonia_InstalledEditorPlugin_Id
+  name: Id
+  nameWithType: InstalledEditorPlugin.Id
+  fullName: Ouse.Godonia.InstalledEditorPlugin.Id
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: Ouse.Godonia.InstalledEditorPlugin.Title*
+  commentId: Overload:Ouse.Godonia.InstalledEditorPlugin.Title
+  href: Ouse.Godonia.InstalledEditorPlugin.html#Ouse_Godonia_InstalledEditorPlugin_Title
+  name: Title
+  nameWithType: InstalledEditorPlugin.Title
+  fullName: Ouse.Godonia.InstalledEditorPlugin.Title
+- uid: Ouse.Godonia.InstalledEditorPlugin.DockSlot*
+  commentId: Overload:Ouse.Godonia.InstalledEditorPlugin.DockSlot
+  href: Ouse.Godonia.InstalledEditorPlugin.html#Ouse_Godonia_InstalledEditorPlugin_DockSlot
+  name: DockSlot
+  nameWithType: InstalledEditorPlugin.DockSlot
+  fullName: Ouse.Godonia.InstalledEditorPlugin.DockSlot
+- uid: Ouse.Godonia.InstalledEditorPlugin.ManifestPath*
+  commentId: Overload:Ouse.Godonia.InstalledEditorPlugin.ManifestPath
+  href: Ouse.Godonia.InstalledEditorPlugin.html#Ouse_Godonia_InstalledEditorPlugin_ManifestPath
+  name: ManifestPath
+  nameWithType: InstalledEditorPlugin.ManifestPath
+  fullName: Ouse.Godonia.InstalledEditorPlugin.ManifestPath
+- uid: Ouse.Godonia.InstalledEditorPlugin.ProjectName*
+  commentId: Overload:Ouse.Godonia.InstalledEditorPlugin.ProjectName
+  href: Ouse.Godonia.InstalledEditorPlugin.html#Ouse_Godonia_InstalledEditorPlugin_ProjectName
+  name: ProjectName
+  nameWithType: InstalledEditorPlugin.ProjectName
+  fullName: Ouse.Godonia.InstalledEditorPlugin.ProjectName
+- uid: Ouse.Godonia.InstalledEditorPlugin.ProjectDir*
+  commentId: Overload:Ouse.Godonia.InstalledEditorPlugin.ProjectDir
+  href: Ouse.Godonia.InstalledEditorPlugin.html#Ouse_Godonia_InstalledEditorPlugin_ProjectDir
+  name: ProjectDir
+  nameWithType: InstalledEditorPlugin.ProjectDir
+  fullName: Ouse.Godonia.InstalledEditorPlugin.ProjectDir

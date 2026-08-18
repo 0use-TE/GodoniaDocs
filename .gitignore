@@ -1,0 +1,6 @@
+_site/
+docs/**/obj/
+*.log
+Thumbs.db
+Desktop.ini
+.DS_Store

@@ -1,0 +1,111 @@
+### YamlMime:ManagedReference
+items:
+- uid: Ouse.Godonia.Input
+  commentId: N:Ouse.Godonia.Input
+  id: Ouse.Godonia.Input
+  children:
+  - Ouse.Godonia.Input.GodotBuiltInActions
+  - Ouse.Godonia.Input.GodotDevices
+  - Ouse.Godonia.Input.IJoypadDevice
+  - Ouse.Godonia.Input.JoypadAxisEventArgs
+  - Ouse.Godonia.Input.JoypadButtonEventArgs
+  - Ouse.Godonia.Input.JoypadEvents
+  - Ouse.Godonia.Input.RawJoypadAxisEventArgs
+  - Ouse.Godonia.Input.RawJoypadButtonEventArgs
+  - Ouse.Godonia.Input.RawJoypadButtonEventType
+  langs:
+  - csharp
+  - vb
+  name: Ouse.Godonia.Input
+  nameWithType: Ouse.Godonia.Input
+  fullName: Ouse.Godonia.Input
+  type: Namespace
+  assemblies:
+  - Ouse.Godonia
+references:
+- uid: Ouse.Godonia.Input.GodotBuiltInActions
+  commentId: T:Ouse.Godonia.Input.GodotBuiltInActions
+  href: Ouse.Godonia.Input.GodotBuiltInActions.html
+  name: GodotBuiltInActions
+  nameWithType: GodotBuiltInActions
+  fullName: Ouse.Godonia.Input.GodotBuiltInActions
+- uid: Ouse.Godonia.Input.GodotDevices
+  commentId: T:Ouse.Godonia.Input.GodotDevices
+  href: Ouse.Godonia.Input.GodotDevices.html
+  name: GodotDevices
+  nameWithType: GodotDevices
+  fullName: Ouse.Godonia.Input.GodotDevices
+- uid: Ouse.Godonia.Input.IJoypadDevice
+  commentId: T:Ouse.Godonia.Input.IJoypadDevice
+  parent: Ouse.Godonia.Input
+  href: Ouse.Godonia.Input.IJoypadDevice.html
+  name: IJoypadDevice
+  nameWithType: IJoypadDevice
+  fullName: Ouse.Godonia.Input.IJoypadDevice
+- uid: Ouse.Godonia.Input.JoypadAxisEventArgs
+  commentId: T:Ouse.Godonia.Input.JoypadAxisEventArgs
+  href: Ouse.Godonia.Input.JoypadAxisEventArgs.html
+  name: JoypadAxisEventArgs
+  nameWithType: JoypadAxisEventArgs
+  fullName: Ouse.Godonia.Input.JoypadAxisEventArgs
+- uid: Ouse.Godonia.Input.JoypadButtonEventArgs
+  commentId: T:Ouse.Godonia.Input.JoypadButtonEventArgs
+  href: Ouse.Godonia.Input.JoypadButtonEventArgs.html
+  name: JoypadButtonEventArgs
+  nameWithType: JoypadButtonEventArgs
+  fullName: Ouse.Godonia.Input.JoypadButtonEventArgs
+- uid: Ouse.Godonia.Input.JoypadEvents
+  commentId: T:Ouse.Godonia.Input.JoypadEvents
+  href: Ouse.Godonia.Input.JoypadEvents.html
+  name: JoypadEvents
+  nameWithType: JoypadEvents
+  fullName: Ouse.Godonia.Input.JoypadEvents
+- uid: Ouse.Godonia.Input.RawJoypadAxisEventArgs
+  commentId: T:Ouse.Godonia.Input.RawJoypadAxisEventArgs
+  href: Ouse.Godonia.Input.RawJoypadAxisEventArgs.html
+  name: RawJoypadAxisEventArgs
+  nameWithType: RawJoypadAxisEventArgs
+  fullName: Ouse.Godonia.Input.RawJoypadAxisEventArgs
+- uid: Ouse.Godonia.Input.RawJoypadButtonEventArgs
+  commentId: T:Ouse.Godonia.Input.RawJoypadButtonEventArgs
+  href: Ouse.Godonia.Input.RawJoypadButtonEventArgs.html
+  name: RawJoypadButtonEventArgs
+  nameWithType: RawJoypadButtonEventArgs
+  fullName: Ouse.Godonia.Input.RawJoypadButtonEventArgs
+- uid: Ouse.Godonia.Input.RawJoypadButtonEventType
+  commentId: T:Ouse.Godonia.Input.RawJoypadButtonEventType
+  parent: Ouse.Godonia.Input
+  href: Ouse.Godonia.Input.RawJoypadButtonEventType.html
+  name: RawJoypadButtonEventType
+  nameWithType: RawJoypadButtonEventType
+  fullName: Ouse.Godonia.Input.RawJoypadButtonEventType
+- uid: Ouse.Godonia.Input
+  commentId: N:Ouse.Godonia.Input
+  href: Ouse.html
+  name: Ouse.Godonia.Input
+  nameWithType: Ouse.Godonia.Input
+  fullName: Ouse.Godonia.Input
+  spec.csharp:
+  - uid: Ouse
+    name: Ouse
+    href: Ouse.html
+  - name: .
+  - uid: Ouse.Godonia
+    name: Godonia
+    href: Ouse.Godonia.html
+  - name: .
+  - uid: Ouse.Godonia.Input
+    name: Input
+    href: Ouse.Godonia.Input.html
+  spec.vb:
+  - uid: Ouse
+    name: Ouse
+    href: Ouse.html
+  - name: .
+  - uid: Ouse.Godonia
+    name: Godonia
+    href: Ouse.Godonia.html
+  - name: .
+  - uid: Ouse.Godonia.Input
+    name: Input
+    href: Ouse.Godonia.Input.html

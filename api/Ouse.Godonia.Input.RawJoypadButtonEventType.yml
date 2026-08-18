@@ -1,0 +1,102 @@
+### YamlMime:ManagedReference
+items:
+- uid: Ouse.Godonia.Input.RawJoypadButtonEventType
+  commentId: T:Ouse.Godonia.Input.RawJoypadButtonEventType
+  id: RawJoypadButtonEventType
+  parent: Ouse.Godonia.Input
+  children:
+  - Ouse.Godonia.Input.RawJoypadButtonEventType.ButtonDown
+  - Ouse.Godonia.Input.RawJoypadButtonEventType.ButtonUp
+  langs:
+  - csharp
+  - vb
+  name: RawJoypadButtonEventType
+  nameWithType: RawJoypadButtonEventType
+  fullName: Ouse.Godonia.Input.RawJoypadButtonEventType
+  type: Enum
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia.Input
+  summary: Represents the type of joypad button event.
+  example: []
+  syntax:
+    content: public enum RawJoypadButtonEventType
+    content.vb: Public Enum RawJoypadButtonEventType
+- uid: Ouse.Godonia.Input.RawJoypadButtonEventType.ButtonDown
+  commentId: F:Ouse.Godonia.Input.RawJoypadButtonEventType.ButtonDown
+  id: ButtonDown
+  parent: Ouse.Godonia.Input.RawJoypadButtonEventType
+  langs:
+  - csharp
+  - vb
+  name: ButtonDown
+  nameWithType: RawJoypadButtonEventType.ButtonDown
+  fullName: Ouse.Godonia.Input.RawJoypadButtonEventType.ButtonDown
+  type: Field
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia.Input
+  summary: The joypad button is pressed.
+  example: []
+  syntax:
+    content: ButtonDown = 0
+    return:
+      type: Ouse.Godonia.Input.RawJoypadButtonEventType
+- uid: Ouse.Godonia.Input.RawJoypadButtonEventType.ButtonUp
+  commentId: F:Ouse.Godonia.Input.RawJoypadButtonEventType.ButtonUp
+  id: ButtonUp
+  parent: Ouse.Godonia.Input.RawJoypadButtonEventType
+  langs:
+  - csharp
+  - vb
+  name: ButtonUp
+  nameWithType: RawJoypadButtonEventType.ButtonUp
+  fullName: Ouse.Godonia.Input.RawJoypadButtonEventType.ButtonUp
+  type: Field
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia.Input
+  summary: The joypad button is released.
+  example: []
+  syntax:
+    content: ButtonUp = 1
+    return:
+      type: Ouse.Godonia.Input.RawJoypadButtonEventType
+references:
+- uid: Ouse.Godonia.Input
+  commentId: N:Ouse.Godonia.Input
+  href: Ouse.html
+  name: Ouse.Godonia.Input
+  nameWithType: Ouse.Godonia.Input
+  fullName: Ouse.Godonia.Input
+  spec.csharp:
+  - uid: Ouse
+    name: Ouse
+    href: Ouse.html
+  - name: .
+  - uid: Ouse.Godonia
+    name: Godonia
+    href: Ouse.Godonia.html
+  - name: .
+  - uid: Ouse.Godonia.Input
+    name: Input
+    href: Ouse.Godonia.Input.html
+  spec.vb:
+  - uid: Ouse
+    name: Ouse
+    href: Ouse.html
+  - name: .
+  - uid: Ouse.Godonia
+    name: Godonia
+    href: Ouse.Godonia.html
+  - name: .
+  - uid: Ouse.Godonia.Input
+    name: Input
+    href: Ouse.Godonia.Input.html
+- uid: Ouse.Godonia.Input.RawJoypadButtonEventType
+  commentId: T:Ouse.Godonia.Input.RawJoypadButtonEventType
+  parent: Ouse.Godonia.Input
+  href: Ouse.Godonia.Input.RawJoypadButtonEventType.html
+  name: RawJoypadButtonEventType
+  nameWithType: RawJoypadButtonEventType
+  fullName: Ouse.Godonia.Input.RawJoypadButtonEventType

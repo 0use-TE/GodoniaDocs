@@ -1,0 +1,157 @@
+### YamlMime:ManagedReference
+items:
+- uid: Ouse.Godonia.Input.IJoypadDevice
+  commentId: T:Ouse.Godonia.Input.IJoypadDevice
+  id: IJoypadDevice
+  parent: Ouse.Godonia.Input
+  children:
+  - Ouse.Godonia.Input.IJoypadDevice.Id
+  langs:
+  - csharp
+  - vb
+  name: IJoypadDevice
+  nameWithType: IJoypadDevice
+  fullName: Ouse.Godonia.Input.IJoypadDevice
+  type: Interface
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia.Input
+  summary: Represents a joypad (game controller) device.
+  example: []
+  syntax:
+    content: 'public interface IJoypadDevice : IInputDevice'
+    content.vb: Public Interface IJoypadDevice Inherits IInputDevice
+  inheritedMembers:
+  - Avalonia.Input.IInputDevice.ProcessRawEvent(Avalonia.Input.Raw.RawInputEventArgs)
+- uid: Ouse.Godonia.Input.IJoypadDevice.Id
+  commentId: P:Ouse.Godonia.Input.IJoypadDevice.Id
+  id: Id
+  parent: Ouse.Godonia.Input.IJoypadDevice
+  langs:
+  - csharp
+  - vb
+  name: Id
+  nameWithType: IJoypadDevice.Id
+  fullName: Ouse.Godonia.Input.IJoypadDevice.Id
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia.Input
+  summary: Gets an identifier uniquely identifying the device (-1 if the device is emulated).
+  example: []
+  syntax:
+    content: int Id { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: ReadOnly Property Id As Integer
+  overload: Ouse.Godonia.Input.IJoypadDevice.Id*
+references:
+- uid: Ouse.Godonia.Input
+  commentId: N:Ouse.Godonia.Input
+  href: Ouse.html
+  name: Ouse.Godonia.Input
+  nameWithType: Ouse.Godonia.Input
+  fullName: Ouse.Godonia.Input
+  spec.csharp:
+  - uid: Ouse
+    name: Ouse
+    href: Ouse.html
+  - name: .
+  - uid: Ouse.Godonia
+    name: Godonia
+    href: Ouse.Godonia.html
+  - name: .
+  - uid: Ouse.Godonia.Input
+    name: Input
+    href: Ouse.Godonia.Input.html
+  spec.vb:
+  - uid: Ouse
+    name: Ouse
+    href: Ouse.html
+  - name: .
+  - uid: Ouse.Godonia
+    name: Godonia
+    href: Ouse.Godonia.html
+  - name: .
+  - uid: Ouse.Godonia.Input
+    name: Input
+    href: Ouse.Godonia.Input.html
+- uid: Avalonia.Input.IInputDevice.ProcessRawEvent(Avalonia.Input.Raw.RawInputEventArgs)
+  commentId: M:Avalonia.Input.IInputDevice.ProcessRawEvent(Avalonia.Input.Raw.RawInputEventArgs)
+  parent: Avalonia.Input.IInputDevice
+  isExternal: true
+  name: ProcessRawEvent(RawInputEventArgs)
+  nameWithType: IInputDevice.ProcessRawEvent(RawInputEventArgs)
+  fullName: Avalonia.Input.IInputDevice.ProcessRawEvent(Avalonia.Input.Raw.RawInputEventArgs)
+  spec.csharp:
+  - uid: Avalonia.Input.IInputDevice.ProcessRawEvent(Avalonia.Input.Raw.RawInputEventArgs)
+    name: ProcessRawEvent
+    isExternal: true
+  - name: (
+  - uid: Avalonia.Input.Raw.RawInputEventArgs
+    name: RawInputEventArgs
+    isExternal: true
+  - name: )
+  spec.vb:
+  - uid: Avalonia.Input.IInputDevice.ProcessRawEvent(Avalonia.Input.Raw.RawInputEventArgs)
+    name: ProcessRawEvent
+    isExternal: true
+  - name: (
+  - uid: Avalonia.Input.Raw.RawInputEventArgs
+    name: RawInputEventArgs
+    isExternal: true
+  - name: )
+- uid: Avalonia.Input.IInputDevice
+  commentId: T:Avalonia.Input.IInputDevice
+  parent: Avalonia.Input
+  isExternal: true
+  name: IInputDevice
+  nameWithType: IInputDevice
+  fullName: Avalonia.Input.IInputDevice
+- uid: Avalonia.Input
+  commentId: N:Avalonia.Input
+  isExternal: true
+  name: Avalonia.Input
+  nameWithType: Avalonia.Input
+  fullName: Avalonia.Input
+  spec.csharp:
+  - uid: Avalonia
+    name: Avalonia
+    isExternal: true
+  - name: .
+  - uid: Avalonia.Input
+    name: Input
+    isExternal: true
+  spec.vb:
+  - uid: Avalonia
+    name: Avalonia
+    isExternal: true
+  - name: .
+  - uid: Avalonia.Input
+    name: Input
+    isExternal: true
+- uid: Ouse.Godonia.Input.IJoypadDevice.Id*
+  commentId: Overload:Ouse.Godonia.Input.IJoypadDevice.Id
+  href: Ouse.Godonia.Input.IJoypadDevice.html#Ouse_Godonia_Input_IJoypadDevice_Id
+  name: Id
+  nameWithType: IJoypadDevice.Id
+  fullName: Ouse.Godonia.Input.IJoypadDevice.Id
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System

@@ -1,0 +1,1099 @@
+### YamlMime:ManagedReference
+items:
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  commentId: T:Ouse.Godonia.EditorPluginWizardL10n.Strings
+  id: EditorPluginWizardL10n.Strings
+  parent: Ouse.Godonia
+  children:
+  - Ouse.Godonia.EditorPluginWizardL10n.Strings.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)
+  - Ouse.Godonia.EditorPluginWizardL10n.Strings.AddToPreview
+  - Ouse.Godonia.EditorPluginWizardL10n.Strings.AddToSln
+  - Ouse.Godonia.EditorPluginWizardL10n.Strings.Cancel
+  - Ouse.Godonia.EditorPluginWizardL10n.Strings.ConfirmUninstall
+  - Ouse.Godonia.EditorPluginWizardL10n.Strings.Create
+  - Ouse.Godonia.EditorPluginWizardL10n.Strings.Creating
+  - Ouse.Godonia.EditorPluginWizardL10n.Strings.DefaultTitle
+  - Ouse.Godonia.EditorPluginWizardL10n.Strings.DockTitle
+  - Ouse.Godonia.EditorPluginWizardL10n.Strings.Heading
+  - Ouse.Godonia.EditorPluginWizardL10n.Strings.Intro
+  - Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelId
+  - Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelName
+  - Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelSlot
+  - Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelTitle
+  - Ouse.Godonia.EditorPluginWizardL10n.Strings.ManageHeading
+  - Ouse.Godonia.EditorPluginWizardL10n.Strings.ManageIntro
+  - Ouse.Godonia.EditorPluginWizardL10n.Strings.Mvvm
+  - Ouse.Godonia.EditorPluginWizardL10n.Strings.NoPlugins
+  - Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotBottom
+  - Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotLeft
+  - Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotMainScreen
+  - Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotRight
+  - Ouse.Godonia.EditorPluginWizardL10n.Strings.Uninstall
+  - Ouse.Godonia.EditorPluginWizardL10n.Strings.Uninstalling
+  langs:
+  - csharp
+  - vb
+  name: EditorPluginWizardL10n.Strings
+  nameWithType: EditorPluginWizardL10n.Strings
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  type: Class
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: 'public sealed record EditorPluginWizardL10n.Strings : IEquatable<EditorPluginWizardL10n.Strings>'
+    content.vb: Public NotInheritable Class EditorPluginWizardL10n.Strings Implements IEquatable(Of EditorPluginWizardL10n.Strings)
+  inheritance:
+  - System.Object
+  implements:
+  - System.IEquatable{Ouse.Godonia.EditorPluginWizardL10n.Strings}
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)
+  commentId: M:Ouse.Godonia.EditorPluginWizardL10n.Strings.#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)
+  id: '#ctor(System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)'
+  parent: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  langs:
+  - csharp
+  - vb
+  name: Strings(string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string)
+  nameWithType: EditorPluginWizardL10n.Strings.Strings(string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string)
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.Strings(string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string, string)
+  type: Constructor
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public Strings(string DockTitle, string Heading, string Intro, string LabelTitle, string LabelName, string LabelId, string LabelSlot, string SlotLeft, string SlotRight, string SlotBottom, string SlotMainScreen, string Mvvm, string AddToSln, string AddToPreview, string Create, string Creating, string DefaultTitle, string ManageHeading, string ManageIntro, string Uninstall, string ConfirmUninstall, string Cancel, string NoPlugins, string Uninstalling)
+    parameters:
+    - id: DockTitle
+      type: System.String
+    - id: Heading
+      type: System.String
+    - id: Intro
+      type: System.String
+    - id: LabelTitle
+      type: System.String
+    - id: LabelName
+      type: System.String
+    - id: LabelId
+      type: System.String
+    - id: LabelSlot
+      type: System.String
+    - id: SlotLeft
+      type: System.String
+    - id: SlotRight
+      type: System.String
+    - id: SlotBottom
+      type: System.String
+    - id: SlotMainScreen
+      type: System.String
+    - id: Mvvm
+      type: System.String
+    - id: AddToSln
+      type: System.String
+    - id: AddToPreview
+      type: System.String
+    - id: Create
+      type: System.String
+    - id: Creating
+      type: System.String
+    - id: DefaultTitle
+      type: System.String
+    - id: ManageHeading
+      type: System.String
+    - id: ManageIntro
+      type: System.String
+    - id: Uninstall
+      type: System.String
+    - id: ConfirmUninstall
+      type: System.String
+    - id: Cancel
+      type: System.String
+    - id: NoPlugins
+      type: System.String
+    - id: Uninstalling
+      type: System.String
+    content.vb: Public Sub New(DockTitle As String, Heading As String, Intro As String, LabelTitle As String, LabelName As String, LabelId As String, LabelSlot As String, SlotLeft As String, SlotRight As String, SlotBottom As String, SlotMainScreen As String, Mvvm As String, AddToSln As String, AddToPreview As String, Create As String, Creating As String, DefaultTitle As String, ManageHeading As String, ManageIntro As String, Uninstall As String, ConfirmUninstall As String, Cancel As String, NoPlugins As String, Uninstalling As String)
+  overload: Ouse.Godonia.EditorPluginWizardL10n.Strings.#ctor*
+  nameWithType.vb: EditorPluginWizardL10n.Strings.New(String, String, String, String, String, String, String, String, String, String, String, String, String, String, String, String, String, String, String, String, String, String, String, String)
+  fullName.vb: Ouse.Godonia.EditorPluginWizardL10n.Strings.New(String, String, String, String, String, String, String, String, String, String, String, String, String, String, String, String, String, String, String, String, String, String, String, String)
+  name.vb: New(String, String, String, String, String, String, String, String, String, String, String, String, String, String, String, String, String, String, String, String, String, String, String, String)
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.DockTitle
+  commentId: P:Ouse.Godonia.EditorPluginWizardL10n.Strings.DockTitle
+  id: DockTitle
+  parent: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  langs:
+  - csharp
+  - vb
+  name: DockTitle
+  nameWithType: EditorPluginWizardL10n.Strings.DockTitle
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.DockTitle
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public string DockTitle { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property DockTitle As String
+  overload: Ouse.Godonia.EditorPluginWizardL10n.Strings.DockTitle*
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.Heading
+  commentId: P:Ouse.Godonia.EditorPluginWizardL10n.Strings.Heading
+  id: Heading
+  parent: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  langs:
+  - csharp
+  - vb
+  name: Heading
+  nameWithType: EditorPluginWizardL10n.Strings.Heading
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.Heading
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public string Heading { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Heading As String
+  overload: Ouse.Godonia.EditorPluginWizardL10n.Strings.Heading*
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.Intro
+  commentId: P:Ouse.Godonia.EditorPluginWizardL10n.Strings.Intro
+  id: Intro
+  parent: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  langs:
+  - csharp
+  - vb
+  name: Intro
+  nameWithType: EditorPluginWizardL10n.Strings.Intro
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.Intro
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public string Intro { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Intro As String
+  overload: Ouse.Godonia.EditorPluginWizardL10n.Strings.Intro*
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelTitle
+  commentId: P:Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelTitle
+  id: LabelTitle
+  parent: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  langs:
+  - csharp
+  - vb
+  name: LabelTitle
+  nameWithType: EditorPluginWizardL10n.Strings.LabelTitle
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelTitle
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public string LabelTitle { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property LabelTitle As String
+  overload: Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelTitle*
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelName
+  commentId: P:Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelName
+  id: LabelName
+  parent: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  langs:
+  - csharp
+  - vb
+  name: LabelName
+  nameWithType: EditorPluginWizardL10n.Strings.LabelName
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelName
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public string LabelName { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property LabelName As String
+  overload: Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelName*
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelId
+  commentId: P:Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelId
+  id: LabelId
+  parent: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  langs:
+  - csharp
+  - vb
+  name: LabelId
+  nameWithType: EditorPluginWizardL10n.Strings.LabelId
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelId
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public string LabelId { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property LabelId As String
+  overload: Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelId*
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelSlot
+  commentId: P:Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelSlot
+  id: LabelSlot
+  parent: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  langs:
+  - csharp
+  - vb
+  name: LabelSlot
+  nameWithType: EditorPluginWizardL10n.Strings.LabelSlot
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelSlot
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public string LabelSlot { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property LabelSlot As String
+  overload: Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelSlot*
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotLeft
+  commentId: P:Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotLeft
+  id: SlotLeft
+  parent: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  langs:
+  - csharp
+  - vb
+  name: SlotLeft
+  nameWithType: EditorPluginWizardL10n.Strings.SlotLeft
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotLeft
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public string SlotLeft { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property SlotLeft As String
+  overload: Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotLeft*
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotRight
+  commentId: P:Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotRight
+  id: SlotRight
+  parent: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  langs:
+  - csharp
+  - vb
+  name: SlotRight
+  nameWithType: EditorPluginWizardL10n.Strings.SlotRight
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotRight
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public string SlotRight { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property SlotRight As String
+  overload: Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotRight*
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotBottom
+  commentId: P:Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotBottom
+  id: SlotBottom
+  parent: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  langs:
+  - csharp
+  - vb
+  name: SlotBottom
+  nameWithType: EditorPluginWizardL10n.Strings.SlotBottom
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotBottom
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public string SlotBottom { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property SlotBottom As String
+  overload: Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotBottom*
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotMainScreen
+  commentId: P:Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotMainScreen
+  id: SlotMainScreen
+  parent: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  langs:
+  - csharp
+  - vb
+  name: SlotMainScreen
+  nameWithType: EditorPluginWizardL10n.Strings.SlotMainScreen
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotMainScreen
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public string SlotMainScreen { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property SlotMainScreen As String
+  overload: Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotMainScreen*
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.Mvvm
+  commentId: P:Ouse.Godonia.EditorPluginWizardL10n.Strings.Mvvm
+  id: Mvvm
+  parent: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  langs:
+  - csharp
+  - vb
+  name: Mvvm
+  nameWithType: EditorPluginWizardL10n.Strings.Mvvm
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.Mvvm
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public string Mvvm { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Mvvm As String
+  overload: Ouse.Godonia.EditorPluginWizardL10n.Strings.Mvvm*
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.AddToSln
+  commentId: P:Ouse.Godonia.EditorPluginWizardL10n.Strings.AddToSln
+  id: AddToSln
+  parent: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  langs:
+  - csharp
+  - vb
+  name: AddToSln
+  nameWithType: EditorPluginWizardL10n.Strings.AddToSln
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.AddToSln
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public string AddToSln { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property AddToSln As String
+  overload: Ouse.Godonia.EditorPluginWizardL10n.Strings.AddToSln*
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.AddToPreview
+  commentId: P:Ouse.Godonia.EditorPluginWizardL10n.Strings.AddToPreview
+  id: AddToPreview
+  parent: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  langs:
+  - csharp
+  - vb
+  name: AddToPreview
+  nameWithType: EditorPluginWizardL10n.Strings.AddToPreview
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.AddToPreview
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public string AddToPreview { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property AddToPreview As String
+  overload: Ouse.Godonia.EditorPluginWizardL10n.Strings.AddToPreview*
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.Create
+  commentId: P:Ouse.Godonia.EditorPluginWizardL10n.Strings.Create
+  id: Create
+  parent: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  langs:
+  - csharp
+  - vb
+  name: Create
+  nameWithType: EditorPluginWizardL10n.Strings.Create
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.Create
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public string Create { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Create As String
+  overload: Ouse.Godonia.EditorPluginWizardL10n.Strings.Create*
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.Creating
+  commentId: P:Ouse.Godonia.EditorPluginWizardL10n.Strings.Creating
+  id: Creating
+  parent: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  langs:
+  - csharp
+  - vb
+  name: Creating
+  nameWithType: EditorPluginWizardL10n.Strings.Creating
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.Creating
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public string Creating { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Creating As String
+  overload: Ouse.Godonia.EditorPluginWizardL10n.Strings.Creating*
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.DefaultTitle
+  commentId: P:Ouse.Godonia.EditorPluginWizardL10n.Strings.DefaultTitle
+  id: DefaultTitle
+  parent: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  langs:
+  - csharp
+  - vb
+  name: DefaultTitle
+  nameWithType: EditorPluginWizardL10n.Strings.DefaultTitle
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.DefaultTitle
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public string DefaultTitle { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property DefaultTitle As String
+  overload: Ouse.Godonia.EditorPluginWizardL10n.Strings.DefaultTitle*
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.ManageHeading
+  commentId: P:Ouse.Godonia.EditorPluginWizardL10n.Strings.ManageHeading
+  id: ManageHeading
+  parent: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  langs:
+  - csharp
+  - vb
+  name: ManageHeading
+  nameWithType: EditorPluginWizardL10n.Strings.ManageHeading
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.ManageHeading
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public string ManageHeading { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property ManageHeading As String
+  overload: Ouse.Godonia.EditorPluginWizardL10n.Strings.ManageHeading*
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.ManageIntro
+  commentId: P:Ouse.Godonia.EditorPluginWizardL10n.Strings.ManageIntro
+  id: ManageIntro
+  parent: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  langs:
+  - csharp
+  - vb
+  name: ManageIntro
+  nameWithType: EditorPluginWizardL10n.Strings.ManageIntro
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.ManageIntro
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public string ManageIntro { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property ManageIntro As String
+  overload: Ouse.Godonia.EditorPluginWizardL10n.Strings.ManageIntro*
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.Uninstall
+  commentId: P:Ouse.Godonia.EditorPluginWizardL10n.Strings.Uninstall
+  id: Uninstall
+  parent: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  langs:
+  - csharp
+  - vb
+  name: Uninstall
+  nameWithType: EditorPluginWizardL10n.Strings.Uninstall
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.Uninstall
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public string Uninstall { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Uninstall As String
+  overload: Ouse.Godonia.EditorPluginWizardL10n.Strings.Uninstall*
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.ConfirmUninstall
+  commentId: P:Ouse.Godonia.EditorPluginWizardL10n.Strings.ConfirmUninstall
+  id: ConfirmUninstall
+  parent: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  langs:
+  - csharp
+  - vb
+  name: ConfirmUninstall
+  nameWithType: EditorPluginWizardL10n.Strings.ConfirmUninstall
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.ConfirmUninstall
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public string ConfirmUninstall { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property ConfirmUninstall As String
+  overload: Ouse.Godonia.EditorPluginWizardL10n.Strings.ConfirmUninstall*
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.Cancel
+  commentId: P:Ouse.Godonia.EditorPluginWizardL10n.Strings.Cancel
+  id: Cancel
+  parent: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  langs:
+  - csharp
+  - vb
+  name: Cancel
+  nameWithType: EditorPluginWizardL10n.Strings.Cancel
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.Cancel
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public string Cancel { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Cancel As String
+  overload: Ouse.Godonia.EditorPluginWizardL10n.Strings.Cancel*
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.NoPlugins
+  commentId: P:Ouse.Godonia.EditorPluginWizardL10n.Strings.NoPlugins
+  id: NoPlugins
+  parent: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  langs:
+  - csharp
+  - vb
+  name: NoPlugins
+  nameWithType: EditorPluginWizardL10n.Strings.NoPlugins
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.NoPlugins
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public string NoPlugins { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property NoPlugins As String
+  overload: Ouse.Godonia.EditorPluginWizardL10n.Strings.NoPlugins*
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.Uninstalling
+  commentId: P:Ouse.Godonia.EditorPluginWizardL10n.Strings.Uninstalling
+  id: Uninstalling
+  parent: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  langs:
+  - csharp
+  - vb
+  name: Uninstalling
+  nameWithType: EditorPluginWizardL10n.Strings.Uninstalling
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.Uninstalling
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public string Uninstalling { get; init; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public Property Uninstalling As String
+  overload: Ouse.Godonia.EditorPluginWizardL10n.Strings.Uninstalling*
+references:
+- uid: Ouse.Godonia
+  commentId: N:Ouse.Godonia
+  href: Ouse.html
+  name: Ouse.Godonia
+  nameWithType: Ouse.Godonia
+  fullName: Ouse.Godonia
+  spec.csharp:
+  - uid: Ouse
+    name: Ouse
+    href: Ouse.html
+  - name: .
+  - uid: Ouse.Godonia
+    name: Godonia
+    href: Ouse.Godonia.html
+  spec.vb:
+  - uid: Ouse
+    name: Ouse
+    href: Ouse.html
+  - name: .
+  - uid: Ouse.Godonia
+    name: Godonia
+    href: Ouse.Godonia.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.IEquatable{Ouse.Godonia.EditorPluginWizardL10n.Strings}
+  commentId: T:System.IEquatable{Ouse.Godonia.EditorPluginWizardL10n.Strings}
+  parent: System
+  definition: System.IEquatable`1
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<EditorPluginWizardL10n.Strings>
+  nameWithType: IEquatable<EditorPluginWizardL10n.Strings>
+  fullName: System.IEquatable<Ouse.Godonia.EditorPluginWizardL10n.Strings>
+  nameWithType.vb: IEquatable(Of EditorPluginWizardL10n.Strings)
+  fullName.vb: System.IEquatable(Of Ouse.Godonia.EditorPluginWizardL10n.Strings)
+  name.vb: IEquatable(Of EditorPluginWizardL10n.Strings)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - uid: Ouse.Godonia.EditorPluginWizardL10n
+    name: EditorPluginWizardL10n
+    href: Ouse.Godonia.EditorPluginWizardL10n.html
+  - name: .
+  - uid: Ouse.Godonia.EditorPluginWizardL10n.Strings
+    name: Strings
+    href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Ouse.Godonia.EditorPluginWizardL10n
+    name: EditorPluginWizardL10n
+    href: Ouse.Godonia.EditorPluginWizardL10n.html
+  - name: .
+  - uid: Ouse.Godonia.EditorPluginWizardL10n.Strings
+    name: Strings
+    href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.IEquatable`1
+  commentId: T:System.IEquatable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  name: IEquatable<T>
+  nameWithType: IEquatable<T>
+  fullName: System.IEquatable<T>
+  nameWithType.vb: IEquatable(Of T)
+  fullName.vb: System.IEquatable(Of T)
+  name.vb: IEquatable(Of T)
+  spec.csharp:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.IEquatable`1
+    name: IEquatable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.iequatable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.#ctor*
+  commentId: Overload:Ouse.Godonia.EditorPluginWizardL10n.Strings.#ctor
+  href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html#Ouse_Godonia_EditorPluginWizardL10n_Strings__ctor_System_String_System_String_System_String_System_String_System_String_System_String_System_String_System_String_System_String_System_String_System_String_System_String_System_String_System_String_System_String_System_String_System_String_System_String_System_String_System_String_System_String_System_String_System_String_System_String_
+  name: Strings
+  nameWithType: EditorPluginWizardL10n.Strings.Strings
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.Strings
+  nameWithType.vb: EditorPluginWizardL10n.Strings.New
+  fullName.vb: Ouse.Godonia.EditorPluginWizardL10n.Strings.New
+  name.vb: New
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.DockTitle*
+  commentId: Overload:Ouse.Godonia.EditorPluginWizardL10n.Strings.DockTitle
+  href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html#Ouse_Godonia_EditorPluginWizardL10n_Strings_DockTitle
+  name: DockTitle
+  nameWithType: EditorPluginWizardL10n.Strings.DockTitle
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.DockTitle
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.Heading*
+  commentId: Overload:Ouse.Godonia.EditorPluginWizardL10n.Strings.Heading
+  href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html#Ouse_Godonia_EditorPluginWizardL10n_Strings_Heading
+  name: Heading
+  nameWithType: EditorPluginWizardL10n.Strings.Heading
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.Heading
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.Intro*
+  commentId: Overload:Ouse.Godonia.EditorPluginWizardL10n.Strings.Intro
+  href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html#Ouse_Godonia_EditorPluginWizardL10n_Strings_Intro
+  name: Intro
+  nameWithType: EditorPluginWizardL10n.Strings.Intro
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.Intro
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelTitle*
+  commentId: Overload:Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelTitle
+  href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html#Ouse_Godonia_EditorPluginWizardL10n_Strings_LabelTitle
+  name: LabelTitle
+  nameWithType: EditorPluginWizardL10n.Strings.LabelTitle
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelTitle
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelName*
+  commentId: Overload:Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelName
+  href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html#Ouse_Godonia_EditorPluginWizardL10n_Strings_LabelName
+  name: LabelName
+  nameWithType: EditorPluginWizardL10n.Strings.LabelName
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelName
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelId*
+  commentId: Overload:Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelId
+  href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html#Ouse_Godonia_EditorPluginWizardL10n_Strings_LabelId
+  name: LabelId
+  nameWithType: EditorPluginWizardL10n.Strings.LabelId
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelId
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelSlot*
+  commentId: Overload:Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelSlot
+  href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html#Ouse_Godonia_EditorPluginWizardL10n_Strings_LabelSlot
+  name: LabelSlot
+  nameWithType: EditorPluginWizardL10n.Strings.LabelSlot
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.LabelSlot
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotLeft*
+  commentId: Overload:Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotLeft
+  href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html#Ouse_Godonia_EditorPluginWizardL10n_Strings_SlotLeft
+  name: SlotLeft
+  nameWithType: EditorPluginWizardL10n.Strings.SlotLeft
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotLeft
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotRight*
+  commentId: Overload:Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotRight
+  href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html#Ouse_Godonia_EditorPluginWizardL10n_Strings_SlotRight
+  name: SlotRight
+  nameWithType: EditorPluginWizardL10n.Strings.SlotRight
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotRight
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotBottom*
+  commentId: Overload:Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotBottom
+  href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html#Ouse_Godonia_EditorPluginWizardL10n_Strings_SlotBottom
+  name: SlotBottom
+  nameWithType: EditorPluginWizardL10n.Strings.SlotBottom
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotBottom
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotMainScreen*
+  commentId: Overload:Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotMainScreen
+  href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html#Ouse_Godonia_EditorPluginWizardL10n_Strings_SlotMainScreen
+  name: SlotMainScreen
+  nameWithType: EditorPluginWizardL10n.Strings.SlotMainScreen
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.SlotMainScreen
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.Mvvm*
+  commentId: Overload:Ouse.Godonia.EditorPluginWizardL10n.Strings.Mvvm
+  href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html#Ouse_Godonia_EditorPluginWizardL10n_Strings_Mvvm
+  name: Mvvm
+  nameWithType: EditorPluginWizardL10n.Strings.Mvvm
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.Mvvm
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.AddToSln*
+  commentId: Overload:Ouse.Godonia.EditorPluginWizardL10n.Strings.AddToSln
+  href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html#Ouse_Godonia_EditorPluginWizardL10n_Strings_AddToSln
+  name: AddToSln
+  nameWithType: EditorPluginWizardL10n.Strings.AddToSln
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.AddToSln
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.AddToPreview*
+  commentId: Overload:Ouse.Godonia.EditorPluginWizardL10n.Strings.AddToPreview
+  href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html#Ouse_Godonia_EditorPluginWizardL10n_Strings_AddToPreview
+  name: AddToPreview
+  nameWithType: EditorPluginWizardL10n.Strings.AddToPreview
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.AddToPreview
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.Create*
+  commentId: Overload:Ouse.Godonia.EditorPluginWizardL10n.Strings.Create
+  href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html#Ouse_Godonia_EditorPluginWizardL10n_Strings_Create
+  name: Create
+  nameWithType: EditorPluginWizardL10n.Strings.Create
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.Create
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.Creating*
+  commentId: Overload:Ouse.Godonia.EditorPluginWizardL10n.Strings.Creating
+  href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html#Ouse_Godonia_EditorPluginWizardL10n_Strings_Creating
+  name: Creating
+  nameWithType: EditorPluginWizardL10n.Strings.Creating
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.Creating
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.DefaultTitle*
+  commentId: Overload:Ouse.Godonia.EditorPluginWizardL10n.Strings.DefaultTitle
+  href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html#Ouse_Godonia_EditorPluginWizardL10n_Strings_DefaultTitle
+  name: DefaultTitle
+  nameWithType: EditorPluginWizardL10n.Strings.DefaultTitle
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.DefaultTitle
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.ManageHeading*
+  commentId: Overload:Ouse.Godonia.EditorPluginWizardL10n.Strings.ManageHeading
+  href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html#Ouse_Godonia_EditorPluginWizardL10n_Strings_ManageHeading
+  name: ManageHeading
+  nameWithType: EditorPluginWizardL10n.Strings.ManageHeading
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.ManageHeading
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.ManageIntro*
+  commentId: Overload:Ouse.Godonia.EditorPluginWizardL10n.Strings.ManageIntro
+  href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html#Ouse_Godonia_EditorPluginWizardL10n_Strings_ManageIntro
+  name: ManageIntro
+  nameWithType: EditorPluginWizardL10n.Strings.ManageIntro
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.ManageIntro
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.Uninstall*
+  commentId: Overload:Ouse.Godonia.EditorPluginWizardL10n.Strings.Uninstall
+  href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html#Ouse_Godonia_EditorPluginWizardL10n_Strings_Uninstall
+  name: Uninstall
+  nameWithType: EditorPluginWizardL10n.Strings.Uninstall
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.Uninstall
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.ConfirmUninstall*
+  commentId: Overload:Ouse.Godonia.EditorPluginWizardL10n.Strings.ConfirmUninstall
+  href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html#Ouse_Godonia_EditorPluginWizardL10n_Strings_ConfirmUninstall
+  name: ConfirmUninstall
+  nameWithType: EditorPluginWizardL10n.Strings.ConfirmUninstall
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.ConfirmUninstall
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.Cancel*
+  commentId: Overload:Ouse.Godonia.EditorPluginWizardL10n.Strings.Cancel
+  href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html#Ouse_Godonia_EditorPluginWizardL10n_Strings_Cancel
+  name: Cancel
+  nameWithType: EditorPluginWizardL10n.Strings.Cancel
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.Cancel
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.NoPlugins*
+  commentId: Overload:Ouse.Godonia.EditorPluginWizardL10n.Strings.NoPlugins
+  href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html#Ouse_Godonia_EditorPluginWizardL10n_Strings_NoPlugins
+  name: NoPlugins
+  nameWithType: EditorPluginWizardL10n.Strings.NoPlugins
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.NoPlugins
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings.Uninstalling*
+  commentId: Overload:Ouse.Godonia.EditorPluginWizardL10n.Strings.Uninstalling
+  href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html#Ouse_Godonia_EditorPluginWizardL10n_Strings_Uninstalling
+  name: Uninstalling
+  nameWithType: EditorPluginWizardL10n.Strings.Uninstalling
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings.Uninstalling

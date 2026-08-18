@@ -1,0 +1,222 @@
+### YamlMime:ManagedReference
+items:
+- uid: Ouse.Godonia
+  commentId: N:Ouse.Godonia
+  id: Ouse.Godonia
+  children:
+  - Ouse.Godonia.AppBuilderExtensions
+  - Ouse.Godonia.AvaloniaControlEngine
+  - Ouse.Godonia.AvaloniaEditorRuntime
+  - Ouse.Godonia.ConversionExtensions
+  - Ouse.Godonia.EditorAvaloniaApp
+  - Ouse.Godonia.EditorLogHub
+  - Ouse.Godonia.EditorPluginCatalog
+  - Ouse.Godonia.EditorPluginLoadContext
+  - Ouse.Godonia.EditorPluginManifest
+  - Ouse.Godonia.EditorPluginScaffoldRequest
+  - Ouse.Godonia.EditorPluginScaffoldResult
+  - Ouse.Godonia.EditorPluginScaffolder
+  - Ouse.Godonia.EditorPluginWizardL10n
+  - Ouse.Godonia.EditorPluginWizardL10n.Strings
+  - Ouse.Godonia.EditorPluginWizardView
+  - Ouse.Godonia.GodotAvalonia
+  - Ouse.Godonia.GodotPlatform
+  - Ouse.Godonia.GodotTopLevel
+  - Ouse.Godonia.GodotTopLevelImpl
+  - Ouse.Godonia.GodotVkPlatformGraphics
+  - Ouse.Godonia.IAvaloniaEditorHost
+  - Ouse.Godonia.IEditorPage
+  - Ouse.Godonia.InstalledEditorPlugin
+  langs:
+  - csharp
+  - vb
+  name: Ouse.Godonia
+  nameWithType: Ouse.Godonia
+  fullName: Ouse.Godonia
+  type: Namespace
+  assemblies:
+  - Ouse.Godonia
+references:
+- uid: Ouse.Godonia.AppBuilderExtensions
+  commentId: T:Ouse.Godonia.AppBuilderExtensions
+  href: Ouse.Godonia.AppBuilderExtensions.html
+  name: AppBuilderExtensions
+  nameWithType: AppBuilderExtensions
+  fullName: Ouse.Godonia.AppBuilderExtensions
+- uid: Ouse.Godonia.AvaloniaControlEngine
+  commentId: T:Ouse.Godonia.AvaloniaControlEngine
+  href: Ouse.Godonia.AvaloniaControlEngine.html
+  name: AvaloniaControlEngine
+  nameWithType: AvaloniaControlEngine
+  fullName: Ouse.Godonia.AvaloniaControlEngine
+- uid: Ouse.Godonia.AvaloniaEditorRuntime
+  commentId: T:Ouse.Godonia.AvaloniaEditorRuntime
+  href: Ouse.Godonia.AvaloniaEditorRuntime.html
+  name: AvaloniaEditorRuntime
+  nameWithType: AvaloniaEditorRuntime
+  fullName: Ouse.Godonia.AvaloniaEditorRuntime
+- uid: Ouse.Godonia.ConversionExtensions
+  commentId: T:Ouse.Godonia.ConversionExtensions
+  href: Ouse.Godonia.ConversionExtensions.html
+  name: ConversionExtensions
+  nameWithType: ConversionExtensions
+  fullName: Ouse.Godonia.ConversionExtensions
+- uid: Ouse.Godonia.EditorAvaloniaApp
+  commentId: T:Ouse.Godonia.EditorAvaloniaApp
+  href: Ouse.Godonia.EditorAvaloniaApp.html
+  name: EditorAvaloniaApp
+  nameWithType: EditorAvaloniaApp
+  fullName: Ouse.Godonia.EditorAvaloniaApp
+- uid: Ouse.Godonia.EditorLogHub
+  commentId: T:Ouse.Godonia.EditorLogHub
+  href: Ouse.Godonia.EditorLogHub.html
+  name: EditorLogHub
+  nameWithType: EditorLogHub
+  fullName: Ouse.Godonia.EditorLogHub
+- uid: Ouse.Godonia.EditorPluginCatalog
+  commentId: T:Ouse.Godonia.EditorPluginCatalog
+  href: Ouse.Godonia.EditorPluginCatalog.html
+  name: EditorPluginCatalog
+  nameWithType: EditorPluginCatalog
+  fullName: Ouse.Godonia.EditorPluginCatalog
+- uid: Ouse.Godonia.EditorPluginLoadContext
+  commentId: T:Ouse.Godonia.EditorPluginLoadContext
+  href: Ouse.Godonia.EditorPluginLoadContext.html
+  name: EditorPluginLoadContext
+  nameWithType: EditorPluginLoadContext
+  fullName: Ouse.Godonia.EditorPluginLoadContext
+- uid: Ouse.Godonia.EditorPluginManifest
+  commentId: T:Ouse.Godonia.EditorPluginManifest
+  href: Ouse.Godonia.EditorPluginManifest.html
+  name: EditorPluginManifest
+  nameWithType: EditorPluginManifest
+  fullName: Ouse.Godonia.EditorPluginManifest
+- uid: Ouse.Godonia.EditorPluginScaffoldRequest
+  commentId: T:Ouse.Godonia.EditorPluginScaffoldRequest
+  parent: Ouse.Godonia
+  href: Ouse.Godonia.EditorPluginScaffoldRequest.html
+  name: EditorPluginScaffoldRequest
+  nameWithType: EditorPluginScaffoldRequest
+  fullName: Ouse.Godonia.EditorPluginScaffoldRequest
+- uid: Ouse.Godonia.EditorPluginScaffoldResult
+  commentId: T:Ouse.Godonia.EditorPluginScaffoldResult
+  parent: Ouse.Godonia
+  href: Ouse.Godonia.EditorPluginScaffoldResult.html
+  name: EditorPluginScaffoldResult
+  nameWithType: EditorPluginScaffoldResult
+  fullName: Ouse.Godonia.EditorPluginScaffoldResult
+- uid: Ouse.Godonia.InstalledEditorPlugin
+  commentId: T:Ouse.Godonia.InstalledEditorPlugin
+  href: Ouse.Godonia.InstalledEditorPlugin.html
+  name: InstalledEditorPlugin
+  nameWithType: InstalledEditorPlugin
+  fullName: Ouse.Godonia.InstalledEditorPlugin
+- uid: Ouse.Godonia.EditorPluginScaffolder
+  commentId: T:Ouse.Godonia.EditorPluginScaffolder
+  href: Ouse.Godonia.EditorPluginScaffolder.html
+  name: EditorPluginScaffolder
+  nameWithType: EditorPluginScaffolder
+  fullName: Ouse.Godonia.EditorPluginScaffolder
+- uid: Ouse.Godonia.EditorPluginWizardL10n
+  commentId: T:Ouse.Godonia.EditorPluginWizardL10n
+  href: Ouse.Godonia.EditorPluginWizardL10n.html
+  name: EditorPluginWizardL10n
+  nameWithType: EditorPluginWizardL10n
+  fullName: Ouse.Godonia.EditorPluginWizardL10n
+- uid: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  commentId: T:Ouse.Godonia.EditorPluginWizardL10n.Strings
+  parent: Ouse.Godonia
+  href: Ouse.Godonia.EditorPluginWizardL10n.html
+  name: EditorPluginWizardL10n.Strings
+  nameWithType: EditorPluginWizardL10n.Strings
+  fullName: Ouse.Godonia.EditorPluginWizardL10n.Strings
+  spec.csharp:
+  - uid: Ouse.Godonia.EditorPluginWizardL10n
+    name: EditorPluginWizardL10n
+    href: Ouse.Godonia.EditorPluginWizardL10n.html
+  - name: .
+  - uid: Ouse.Godonia.EditorPluginWizardL10n.Strings
+    name: Strings
+    href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html
+  spec.vb:
+  - uid: Ouse.Godonia.EditorPluginWizardL10n
+    name: EditorPluginWizardL10n
+    href: Ouse.Godonia.EditorPluginWizardL10n.html
+  - name: .
+  - uid: Ouse.Godonia.EditorPluginWizardL10n.Strings
+    name: Strings
+    href: Ouse.Godonia.EditorPluginWizardL10n.Strings.html
+- uid: Ouse.Godonia.EditorPluginWizardView
+  commentId: T:Ouse.Godonia.EditorPluginWizardView
+  href: Ouse.Godonia.EditorPluginWizardView.html
+  name: EditorPluginWizardView
+  nameWithType: EditorPluginWizardView
+  fullName: Ouse.Godonia.EditorPluginWizardView
+- uid: Ouse.Godonia.GodotAvalonia
+  commentId: T:Ouse.Godonia.GodotAvalonia
+  href: Ouse.Godonia.GodotAvalonia.html
+  name: GodotAvalonia
+  nameWithType: GodotAvalonia
+  fullName: Ouse.Godonia.GodotAvalonia
+- uid: Ouse.Godonia.GodotPlatform
+  commentId: T:Ouse.Godonia.GodotPlatform
+  href: Ouse.Godonia.GodotPlatform.html
+  name: GodotPlatform
+  nameWithType: GodotPlatform
+  fullName: Ouse.Godonia.GodotPlatform
+- uid: Ouse.Godonia.GodotTopLevel
+  commentId: T:Ouse.Godonia.GodotTopLevel
+  parent: Ouse.Godonia
+  href: Ouse.Godonia.GodotTopLevel.html
+  name: GodotTopLevel
+  nameWithType: GodotTopLevel
+  fullName: Ouse.Godonia.GodotTopLevel
+- uid: Ouse.Godonia.GodotTopLevelImpl
+  commentId: T:Ouse.Godonia.GodotTopLevelImpl
+  parent: Ouse.Godonia
+  href: Ouse.Godonia.GodotTopLevelImpl.html
+  name: GodotTopLevelImpl
+  nameWithType: GodotTopLevelImpl
+  fullName: Ouse.Godonia.GodotTopLevelImpl
+- uid: Ouse.Godonia.GodotVkPlatformGraphics
+  commentId: T:Ouse.Godonia.GodotVkPlatformGraphics
+  parent: Ouse.Godonia
+  href: Ouse.Godonia.GodotVkPlatformGraphics.html
+  name: GodotVkPlatformGraphics
+  nameWithType: GodotVkPlatformGraphics
+  fullName: Ouse.Godonia.GodotVkPlatformGraphics
+- uid: Ouse.Godonia.IAvaloniaEditorHost
+  commentId: T:Ouse.Godonia.IAvaloniaEditorHost
+  parent: Ouse.Godonia
+  href: Ouse.Godonia.IAvaloniaEditorHost.html
+  name: IAvaloniaEditorHost
+  nameWithType: IAvaloniaEditorHost
+  fullName: Ouse.Godonia.IAvaloniaEditorHost
+- uid: Ouse.Godonia.IEditorPage
+  commentId: T:Ouse.Godonia.IEditorPage
+  href: Ouse.Godonia.IEditorPage.html
+  name: IEditorPage
+  nameWithType: IEditorPage
+  fullName: Ouse.Godonia.IEditorPage
+- uid: Ouse.Godonia
+  commentId: N:Ouse.Godonia
+  href: Ouse.html
+  name: Ouse.Godonia
+  nameWithType: Ouse.Godonia
+  fullName: Ouse.Godonia
+  spec.csharp:
+  - uid: Ouse
+    name: Ouse
+    href: Ouse.html
+  - name: .
+  - uid: Ouse.Godonia
+    name: Godonia
+    href: Ouse.Godonia.html
+  spec.vb:
+  - uid: Ouse
+    name: Ouse
+    href: Ouse.html
+  - name: .
+  - uid: Ouse.Godonia
+    name: Godonia
+    href: Ouse.Godonia.html

@@ -1,0 +1,1814 @@
+### YamlMime:ManagedReference
+items:
+- uid: Ouse.Godonia.GodotTopLevelImpl
+  commentId: T:Ouse.Godonia.GodotTopLevelImpl
+  id: GodotTopLevelImpl
+  parent: Ouse.Godonia
+  children:
+  - Ouse.Godonia.GodotTopLevelImpl.#ctor(Ouse.Godonia.GodotVkPlatformGraphics,Avalonia.Input.Platform.IClipboard,Avalonia.Rendering.Composition.Compositor)
+  - Ouse.Godonia.GodotTopLevelImpl.ClientSize
+  - Ouse.Godonia.GodotTopLevelImpl.Closed
+  - Ouse.Godonia.GodotTopLevelImpl.Compositor
+  - Ouse.Godonia.GodotTopLevelImpl.CursorChanged
+  - Ouse.Godonia.GodotTopLevelImpl.Dispose
+  - Ouse.Godonia.GodotTopLevelImpl.GetGdTexture
+  - Ouse.Godonia.GodotTopLevelImpl.Input
+  - Ouse.Godonia.GodotTopLevelImpl.LostFocus
+  - Ouse.Godonia.GodotTopLevelImpl.OnDraw(Avalonia.Rect)
+  - Ouse.Godonia.GodotTopLevelImpl.OnJoypadButton(Godot.InputEventJoypadButton,System.UInt64)
+  - Ouse.Godonia.GodotTopLevelImpl.OnJoypadMotion(Godot.InputEventJoypadMotion,System.UInt64)
+  - Ouse.Godonia.GodotTopLevelImpl.OnKey(Godot.InputEventKey,System.UInt64)
+  - Ouse.Godonia.GodotTopLevelImpl.OnLostFocus
+  - Ouse.Godonia.GodotTopLevelImpl.OnMouseButton(Godot.InputEventMouseButton,System.UInt64)
+  - Ouse.Godonia.GodotTopLevelImpl.OnMouseExited(System.UInt64)
+  - Ouse.Godonia.GodotTopLevelImpl.OnMouseMotion(Godot.InputEventMouseMotion,System.UInt64)
+  - Ouse.Godonia.GodotTopLevelImpl.OnScreenDrag(Godot.InputEventScreenDrag,System.UInt64)
+  - Ouse.Godonia.GodotTopLevelImpl.OnScreenTouch(Godot.InputEventScreenTouch,System.UInt64)
+  - Ouse.Godonia.GodotTopLevelImpl.Paint
+  - Ouse.Godonia.GodotTopLevelImpl.RenderScaling
+  - Ouse.Godonia.GodotTopLevelImpl.Resized
+  - Ouse.Godonia.GodotTopLevelImpl.ScalingChanged
+  - Ouse.Godonia.GodotTopLevelImpl.SetRenderSize(Avalonia.PixelSize,System.Double)
+  - Ouse.Godonia.GodotTopLevelImpl.SurfaceDrawCount
+  - Ouse.Godonia.GodotTopLevelImpl.TransparencyLevel
+  - Ouse.Godonia.GodotTopLevelImpl.TransparencyLevelChanged
+  langs:
+  - csharp
+  - vb
+  name: GodotTopLevelImpl
+  nameWithType: GodotTopLevelImpl
+  fullName: Ouse.Godonia.GodotTopLevelImpl
+  type: Class
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  summary: Implementation of Avalonia <xref href="Avalonia.Platform.ITopLevelImpl" data-throw-if-not-resolved="false"></xref> that renders to a Godot texture.
+  example: []
+  syntax:
+    content: 'public sealed class GodotTopLevelImpl : ITopLevelImpl, IOptionalFeatureProvider, IDisposable'
+    content.vb: Public NotInheritable Class GodotTopLevelImpl Implements ITopLevelImpl, IOptionalFeatureProvider, IDisposable
+  inheritance:
+  - System.Object
+  implements:
+  - Avalonia.Platform.ITopLevelImpl
+  - Avalonia.IOptionalFeatureProvider
+  - System.IDisposable
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: Ouse.Godonia.GodotTopLevelImpl.RenderScaling
+  commentId: P:Ouse.Godonia.GodotTopLevelImpl.RenderScaling
+  id: RenderScaling
+  parent: Ouse.Godonia.GodotTopLevelImpl
+  langs:
+  - csharp
+  - vb
+  name: RenderScaling
+  nameWithType: GodotTopLevelImpl.RenderScaling
+  fullName: Ouse.Godonia.GodotTopLevelImpl.RenderScaling
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  summary: Gets the scaling factor for the toplevel. This is used for rendering.
+  example: []
+  syntax:
+    content: public double RenderScaling { get; }
+    parameters: []
+    return:
+      type: System.Double
+    content.vb: Public Property RenderScaling As Double
+  overload: Ouse.Godonia.GodotTopLevelImpl.RenderScaling*
+  implements:
+  - Avalonia.Platform.ITopLevelImpl.RenderScaling
+- uid: Ouse.Godonia.GodotTopLevelImpl.Compositor
+  commentId: P:Ouse.Godonia.GodotTopLevelImpl.Compositor
+  id: Compositor
+  parent: Ouse.Godonia.GodotTopLevelImpl
+  langs:
+  - csharp
+  - vb
+  name: Compositor
+  nameWithType: GodotTopLevelImpl.Compositor
+  fullName: Ouse.Godonia.GodotTopLevelImpl.Compositor
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  summary: Gets the compositor that's compatible with the toplevel
+  example: []
+  syntax:
+    content: public Compositor Compositor { get; }
+    parameters: []
+    return:
+      type: Avalonia.Rendering.Composition.Compositor
+    content.vb: Public ReadOnly Property Compositor As Compositor
+  overload: Ouse.Godonia.GodotTopLevelImpl.Compositor*
+  implements:
+  - Avalonia.Platform.ITopLevelImpl.Compositor
+- uid: Ouse.Godonia.GodotTopLevelImpl.ClientSize
+  commentId: P:Ouse.Godonia.GodotTopLevelImpl.ClientSize
+  id: ClientSize
+  parent: Ouse.Godonia.GodotTopLevelImpl
+  langs:
+  - csharp
+  - vb
+  name: ClientSize
+  nameWithType: GodotTopLevelImpl.ClientSize
+  fullName: Ouse.Godonia.GodotTopLevelImpl.ClientSize
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  summary: Gets the client size of the toplevel.
+  example: []
+  syntax:
+    content: public Size ClientSize { get; }
+    parameters: []
+    return:
+      type: Avalonia.Size
+    content.vb: Public Property ClientSize As Size
+  overload: Ouse.Godonia.GodotTopLevelImpl.ClientSize*
+  implements:
+  - Avalonia.Platform.ITopLevelImpl.ClientSize
+- uid: Ouse.Godonia.GodotTopLevelImpl.TransparencyLevel
+  commentId: P:Ouse.Godonia.GodotTopLevelImpl.TransparencyLevel
+  id: TransparencyLevel
+  parent: Ouse.Godonia.GodotTopLevelImpl
+  langs:
+  - csharp
+  - vb
+  name: TransparencyLevel
+  nameWithType: GodotTopLevelImpl.TransparencyLevel
+  fullName: Ouse.Godonia.GodotTopLevelImpl.TransparencyLevel
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  summary: Gets the current <xref href="Avalonia.Controls.WindowTransparencyLevel" data-throw-if-not-resolved="false"></xref> of the TopLevel.
+  example: []
+  syntax:
+    content: public WindowTransparencyLevel TransparencyLevel { get; }
+    parameters: []
+    return:
+      type: Avalonia.Controls.WindowTransparencyLevel
+    content.vb: Public Property TransparencyLevel As WindowTransparencyLevel
+  overload: Ouse.Godonia.GodotTopLevelImpl.TransparencyLevel*
+  implements:
+  - Avalonia.Platform.ITopLevelImpl.TransparencyLevel
+- uid: Ouse.Godonia.GodotTopLevelImpl.Paint
+  commentId: P:Ouse.Godonia.GodotTopLevelImpl.Paint
+  id: Paint
+  parent: Ouse.Godonia.GodotTopLevelImpl
+  langs:
+  - csharp
+  - vb
+  name: Paint
+  nameWithType: GodotTopLevelImpl.Paint
+  fullName: Ouse.Godonia.GodotTopLevelImpl.Paint
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  summary: Gets or sets a method called when the toplevel requires painting.
+  example: []
+  syntax:
+    content: public Action<Rect>? Paint { get; set; }
+    parameters: []
+    return:
+      type: System.Action{Avalonia.Rect}
+    content.vb: Public Property Paint As Action(Of Rect)
+  overload: Ouse.Godonia.GodotTopLevelImpl.Paint*
+  implements:
+  - Avalonia.Platform.ITopLevelImpl.Paint
+- uid: Ouse.Godonia.GodotTopLevelImpl.Resized
+  commentId: P:Ouse.Godonia.GodotTopLevelImpl.Resized
+  id: Resized
+  parent: Ouse.Godonia.GodotTopLevelImpl
+  langs:
+  - csharp
+  - vb
+  name: Resized
+  nameWithType: GodotTopLevelImpl.Resized
+  fullName: Ouse.Godonia.GodotTopLevelImpl.Resized
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  summary: Gets or sets a method called when the toplevel is resized.
+  example: []
+  syntax:
+    content: public Action<Size, WindowResizeReason>? Resized { get; set; }
+    parameters: []
+    return:
+      type: System.Action{Avalonia.Size,Avalonia.Controls.WindowResizeReason}
+    content.vb: Public Property Resized As Action(Of Size, WindowResizeReason)
+  overload: Ouse.Godonia.GodotTopLevelImpl.Resized*
+  implements:
+  - Avalonia.Platform.ITopLevelImpl.Resized
+- uid: Ouse.Godonia.GodotTopLevelImpl.Closed
+  commentId: P:Ouse.Godonia.GodotTopLevelImpl.Closed
+  id: Closed
+  parent: Ouse.Godonia.GodotTopLevelImpl
+  langs:
+  - csharp
+  - vb
+  name: Closed
+  nameWithType: GodotTopLevelImpl.Closed
+  fullName: Ouse.Godonia.GodotTopLevelImpl.Closed
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  summary: Gets or sets a method called when the underlying implementation is destroyed.
+  example: []
+  syntax:
+    content: public Action? Closed { get; set; }
+    parameters: []
+    return:
+      type: System.Action
+    content.vb: Public Property Closed As Action
+  overload: Ouse.Godonia.GodotTopLevelImpl.Closed*
+  implements:
+  - Avalonia.Platform.ITopLevelImpl.Closed
+- uid: Ouse.Godonia.GodotTopLevelImpl.Input
+  commentId: P:Ouse.Godonia.GodotTopLevelImpl.Input
+  id: Input
+  parent: Ouse.Godonia.GodotTopLevelImpl
+  langs:
+  - csharp
+  - vb
+  name: Input
+  nameWithType: GodotTopLevelImpl.Input
+  fullName: Ouse.Godonia.GodotTopLevelImpl.Input
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  summary: Gets or sets a method called when the toplevel receives input.
+  example: []
+  syntax:
+    content: public Action<RawInputEventArgs>? Input { get; set; }
+    parameters: []
+    return:
+      type: System.Action{Avalonia.Input.Raw.RawInputEventArgs}
+    content.vb: Public Property Input As Action(Of RawInputEventArgs)
+  overload: Ouse.Godonia.GodotTopLevelImpl.Input*
+  implements:
+  - Avalonia.Platform.ITopLevelImpl.Input
+- uid: Ouse.Godonia.GodotTopLevelImpl.LostFocus
+  commentId: P:Ouse.Godonia.GodotTopLevelImpl.LostFocus
+  id: LostFocus
+  parent: Ouse.Godonia.GodotTopLevelImpl
+  langs:
+  - csharp
+  - vb
+  name: LostFocus
+  nameWithType: GodotTopLevelImpl.LostFocus
+  fullName: Ouse.Godonia.GodotTopLevelImpl.LostFocus
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  summary: Gets or sets a method called when the input focus is lost.
+  example: []
+  syntax:
+    content: public Action? LostFocus { get; set; }
+    parameters: []
+    return:
+      type: System.Action
+    content.vb: Public Property LostFocus As Action
+  overload: Ouse.Godonia.GodotTopLevelImpl.LostFocus*
+  implements:
+  - Avalonia.Platform.ITopLevelImpl.LostFocus
+- uid: Ouse.Godonia.GodotTopLevelImpl.CursorChanged
+  commentId: P:Ouse.Godonia.GodotTopLevelImpl.CursorChanged
+  id: CursorChanged
+  parent: Ouse.Godonia.GodotTopLevelImpl
+  langs:
+  - csharp
+  - vb
+  name: CursorChanged
+  nameWithType: GodotTopLevelImpl.CursorChanged
+  fullName: Ouse.Godonia.GodotTopLevelImpl.CursorChanged
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public Action<ICursorImpl?>? CursorChanged { get; set; }
+    parameters: []
+    return:
+      type: System.Action{Avalonia.Platform.ICursorImpl}
+    content.vb: Public Property CursorChanged As Action(Of ICursorImpl)
+  overload: Ouse.Godonia.GodotTopLevelImpl.CursorChanged*
+- uid: Ouse.Godonia.GodotTopLevelImpl.ScalingChanged
+  commentId: P:Ouse.Godonia.GodotTopLevelImpl.ScalingChanged
+  id: ScalingChanged
+  parent: Ouse.Godonia.GodotTopLevelImpl
+  langs:
+  - csharp
+  - vb
+  name: ScalingChanged
+  nameWithType: GodotTopLevelImpl.ScalingChanged
+  fullName: Ouse.Godonia.GodotTopLevelImpl.ScalingChanged
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  summary: Gets or sets a method called when the toplevel's scaling changes.
+  example: []
+  syntax:
+    content: public Action<double>? ScalingChanged { get; set; }
+    parameters: []
+    return:
+      type: System.Action{System.Double}
+    content.vb: Public Property ScalingChanged As Action(Of Double)
+  overload: Ouse.Godonia.GodotTopLevelImpl.ScalingChanged*
+  implements:
+  - Avalonia.Platform.ITopLevelImpl.ScalingChanged
+- uid: Ouse.Godonia.GodotTopLevelImpl.TransparencyLevelChanged
+  commentId: P:Ouse.Godonia.GodotTopLevelImpl.TransparencyLevelChanged
+  id: TransparencyLevelChanged
+  parent: Ouse.Godonia.GodotTopLevelImpl
+  langs:
+  - csharp
+  - vb
+  name: TransparencyLevelChanged
+  nameWithType: GodotTopLevelImpl.TransparencyLevelChanged
+  fullName: Ouse.Godonia.GodotTopLevelImpl.TransparencyLevelChanged
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  summary: Gets or sets a method called when the toplevel's TransparencyLevel changes.
+  example: []
+  syntax:
+    content: public Action<WindowTransparencyLevel>? TransparencyLevelChanged { get; set; }
+    parameters: []
+    return:
+      type: System.Action{Avalonia.Controls.WindowTransparencyLevel}
+    content.vb: Public Property TransparencyLevelChanged As Action(Of WindowTransparencyLevel)
+  overload: Ouse.Godonia.GodotTopLevelImpl.TransparencyLevelChanged*
+  implements:
+  - Avalonia.Platform.ITopLevelImpl.TransparencyLevelChanged
+- uid: Ouse.Godonia.GodotTopLevelImpl.#ctor(Ouse.Godonia.GodotVkPlatformGraphics,Avalonia.Input.Platform.IClipboard,Avalonia.Rendering.Composition.Compositor)
+  commentId: M:Ouse.Godonia.GodotTopLevelImpl.#ctor(Ouse.Godonia.GodotVkPlatformGraphics,Avalonia.Input.Platform.IClipboard,Avalonia.Rendering.Composition.Compositor)
+  id: '#ctor(Ouse.Godonia.GodotVkPlatformGraphics,Avalonia.Input.Platform.IClipboard,Avalonia.Rendering.Composition.Compositor)'
+  parent: Ouse.Godonia.GodotTopLevelImpl
+  langs:
+  - csharp
+  - vb
+  name: GodotTopLevelImpl(GodotVkPlatformGraphics, IClipboard, Compositor)
+  nameWithType: GodotTopLevelImpl.GodotTopLevelImpl(GodotVkPlatformGraphics, IClipboard, Compositor)
+  fullName: Ouse.Godonia.GodotTopLevelImpl.GodotTopLevelImpl(Ouse.Godonia.GodotVkPlatformGraphics, Avalonia.Input.Platform.IClipboard, Avalonia.Rendering.Composition.Compositor)
+  type: Constructor
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public GodotTopLevelImpl(GodotVkPlatformGraphics platformGraphics, IClipboard clipboard, Compositor compositor)
+    parameters:
+    - id: platformGraphics
+      type: Ouse.Godonia.GodotVkPlatformGraphics
+    - id: clipboard
+      type: Avalonia.Input.Platform.IClipboard
+    - id: compositor
+      type: Avalonia.Rendering.Composition.Compositor
+    content.vb: Public Sub New(platformGraphics As GodotVkPlatformGraphics, clipboard As IClipboard, compositor As Compositor)
+  overload: Ouse.Godonia.GodotTopLevelImpl.#ctor*
+  nameWithType.vb: GodotTopLevelImpl.New(GodotVkPlatformGraphics, IClipboard, Compositor)
+  fullName.vb: Ouse.Godonia.GodotTopLevelImpl.New(Ouse.Godonia.GodotVkPlatformGraphics, Avalonia.Input.Platform.IClipboard, Avalonia.Rendering.Composition.Compositor)
+  name.vb: New(GodotVkPlatformGraphics, IClipboard, Compositor)
+- uid: Ouse.Godonia.GodotTopLevelImpl.GetGdTexture
+  commentId: M:Ouse.Godonia.GodotTopLevelImpl.GetGdTexture
+  id: GetGdTexture
+  parent: Ouse.Godonia.GodotTopLevelImpl
+  langs:
+  - csharp
+  - vb
+  name: GetGdTexture()
+  nameWithType: GodotTopLevelImpl.GetGdTexture()
+  fullName: Ouse.Godonia.GodotTopLevelImpl.GetGdTexture()
+  type: Method
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  summary: Godot texture that Avalonia renders into (for the project-side host <code>_Draw</code>).
+  example: []
+  syntax:
+    content: public Texture2Drd GetGdTexture()
+    return:
+      type: Godot.Texture2Drd
+    content.vb: Public Function GetGdTexture() As Texture2Drd
+  overload: Ouse.Godonia.GodotTopLevelImpl.GetGdTexture*
+- uid: Ouse.Godonia.GodotTopLevelImpl.SurfaceDrawCount
+  commentId: P:Ouse.Godonia.GodotTopLevelImpl.SurfaceDrawCount
+  id: SurfaceDrawCount
+  parent: Ouse.Godonia.GodotTopLevelImpl
+  langs:
+  - csharp
+  - vb
+  name: SurfaceDrawCount
+  nameWithType: GodotTopLevelImpl.SurfaceDrawCount
+  fullName: Ouse.Godonia.GodotTopLevelImpl.SurfaceDrawCount
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  summary: How many times the current surface has been drawn (used to detect post-resize redraws).
+  example: []
+  syntax:
+    content: public ulong SurfaceDrawCount { get; }
+    parameters: []
+    return:
+      type: System.UInt64
+    content.vb: Public ReadOnly Property SurfaceDrawCount As ULong
+  overload: Ouse.Godonia.GodotTopLevelImpl.SurfaceDrawCount*
+- uid: Ouse.Godonia.GodotTopLevelImpl.SetRenderSize(Avalonia.PixelSize,System.Double)
+  commentId: M:Ouse.Godonia.GodotTopLevelImpl.SetRenderSize(Avalonia.PixelSize,System.Double)
+  id: SetRenderSize(Avalonia.PixelSize,System.Double)
+  parent: Ouse.Godonia.GodotTopLevelImpl
+  langs:
+  - csharp
+  - vb
+  name: SetRenderSize(PixelSize, double)
+  nameWithType: GodotTopLevelImpl.SetRenderSize(PixelSize, double)
+  fullName: Ouse.Godonia.GodotTopLevelImpl.SetRenderSize(Avalonia.PixelSize, double)
+  type: Method
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: >-
+      [SuppressMessage("ReSharper", "CompareOfFloatsByEqualityOperator", Justification = "Doesn't affect correctness")]
+
+      public void SetRenderSize(PixelSize renderSize, double renderScaling)
+    parameters:
+    - id: renderSize
+      type: Avalonia.PixelSize
+    - id: renderScaling
+      type: System.Double
+    content.vb: >-
+      <SuppressMessage("ReSharper", "CompareOfFloatsByEqualityOperator", Justification:="Doesn't affect correctness")>
+
+      Public Sub SetRenderSize(renderSize As PixelSize, renderScaling As Double)
+  overload: Ouse.Godonia.GodotTopLevelImpl.SetRenderSize*
+  attributes:
+  - type: System.Diagnostics.CodeAnalysis.SuppressMessageAttribute
+    ctor: System.Diagnostics.CodeAnalysis.SuppressMessageAttribute.#ctor(System.String,System.String)
+    arguments:
+    - type: System.String
+      value: ReSharper
+    - type: System.String
+      value: CompareOfFloatsByEqualityOperator
+    namedArguments:
+    - name: Justification
+      type: System.String
+      value: Doesn't affect correctness
+  nameWithType.vb: GodotTopLevelImpl.SetRenderSize(PixelSize, Double)
+  fullName.vb: Ouse.Godonia.GodotTopLevelImpl.SetRenderSize(Avalonia.PixelSize, Double)
+  name.vb: SetRenderSize(PixelSize, Double)
+- uid: Ouse.Godonia.GodotTopLevelImpl.OnDraw(Avalonia.Rect)
+  commentId: M:Ouse.Godonia.GodotTopLevelImpl.OnDraw(Avalonia.Rect)
+  id: OnDraw(Avalonia.Rect)
+  parent: Ouse.Godonia.GodotTopLevelImpl
+  langs:
+  - csharp
+  - vb
+  name: OnDraw(Rect)
+  nameWithType: GodotTopLevelImpl.OnDraw(Rect)
+  fullName: Ouse.Godonia.GodotTopLevelImpl.OnDraw(Avalonia.Rect)
+  type: Method
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public void OnDraw(Rect rect)
+    parameters:
+    - id: rect
+      type: Avalonia.Rect
+    content.vb: Public Sub OnDraw(rect As Rect)
+  overload: Ouse.Godonia.GodotTopLevelImpl.OnDraw*
+- uid: Ouse.Godonia.GodotTopLevelImpl.OnMouseMotion(Godot.InputEventMouseMotion,System.UInt64)
+  commentId: M:Ouse.Godonia.GodotTopLevelImpl.OnMouseMotion(Godot.InputEventMouseMotion,System.UInt64)
+  id: OnMouseMotion(Godot.InputEventMouseMotion,System.UInt64)
+  parent: Ouse.Godonia.GodotTopLevelImpl
+  langs:
+  - csharp
+  - vb
+  name: OnMouseMotion(InputEventMouseMotion, ulong)
+  nameWithType: GodotTopLevelImpl.OnMouseMotion(InputEventMouseMotion, ulong)
+  fullName: Ouse.Godonia.GodotTopLevelImpl.OnMouseMotion(Godot.InputEventMouseMotion, ulong)
+  type: Method
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public bool OnMouseMotion(InputEventMouseMotion inputEvent, ulong timestamp)
+    parameters:
+    - id: inputEvent
+      type: Godot.InputEventMouseMotion
+    - id: timestamp
+      type: System.UInt64
+    return:
+      type: System.Boolean
+    content.vb: Public Function OnMouseMotion(inputEvent As InputEventMouseMotion, timestamp As ULong) As Boolean
+  overload: Ouse.Godonia.GodotTopLevelImpl.OnMouseMotion*
+  nameWithType.vb: GodotTopLevelImpl.OnMouseMotion(InputEventMouseMotion, ULong)
+  fullName.vb: Ouse.Godonia.GodotTopLevelImpl.OnMouseMotion(Godot.InputEventMouseMotion, ULong)
+  name.vb: OnMouseMotion(InputEventMouseMotion, ULong)
+- uid: Ouse.Godonia.GodotTopLevelImpl.OnMouseButton(Godot.InputEventMouseButton,System.UInt64)
+  commentId: M:Ouse.Godonia.GodotTopLevelImpl.OnMouseButton(Godot.InputEventMouseButton,System.UInt64)
+  id: OnMouseButton(Godot.InputEventMouseButton,System.UInt64)
+  parent: Ouse.Godonia.GodotTopLevelImpl
+  langs:
+  - csharp
+  - vb
+  name: OnMouseButton(InputEventMouseButton, ulong)
+  nameWithType: GodotTopLevelImpl.OnMouseButton(InputEventMouseButton, ulong)
+  fullName: Ouse.Godonia.GodotTopLevelImpl.OnMouseButton(Godot.InputEventMouseButton, ulong)
+  type: Method
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public bool OnMouseButton(InputEventMouseButton inputEvent, ulong timestamp)
+    parameters:
+    - id: inputEvent
+      type: Godot.InputEventMouseButton
+    - id: timestamp
+      type: System.UInt64
+    return:
+      type: System.Boolean
+    content.vb: Public Function OnMouseButton(inputEvent As InputEventMouseButton, timestamp As ULong) As Boolean
+  overload: Ouse.Godonia.GodotTopLevelImpl.OnMouseButton*
+  nameWithType.vb: GodotTopLevelImpl.OnMouseButton(InputEventMouseButton, ULong)
+  fullName.vb: Ouse.Godonia.GodotTopLevelImpl.OnMouseButton(Godot.InputEventMouseButton, ULong)
+  name.vb: OnMouseButton(InputEventMouseButton, ULong)
+- uid: Ouse.Godonia.GodotTopLevelImpl.OnScreenTouch(Godot.InputEventScreenTouch,System.UInt64)
+  commentId: M:Ouse.Godonia.GodotTopLevelImpl.OnScreenTouch(Godot.InputEventScreenTouch,System.UInt64)
+  id: OnScreenTouch(Godot.InputEventScreenTouch,System.UInt64)
+  parent: Ouse.Godonia.GodotTopLevelImpl
+  langs:
+  - csharp
+  - vb
+  name: OnScreenTouch(InputEventScreenTouch, ulong)
+  nameWithType: GodotTopLevelImpl.OnScreenTouch(InputEventScreenTouch, ulong)
+  fullName: Ouse.Godonia.GodotTopLevelImpl.OnScreenTouch(Godot.InputEventScreenTouch, ulong)
+  type: Method
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public bool OnScreenTouch(InputEventScreenTouch inputEvent, ulong timestamp)
+    parameters:
+    - id: inputEvent
+      type: Godot.InputEventScreenTouch
+    - id: timestamp
+      type: System.UInt64
+    return:
+      type: System.Boolean
+    content.vb: Public Function OnScreenTouch(inputEvent As InputEventScreenTouch, timestamp As ULong) As Boolean
+  overload: Ouse.Godonia.GodotTopLevelImpl.OnScreenTouch*
+  nameWithType.vb: GodotTopLevelImpl.OnScreenTouch(InputEventScreenTouch, ULong)
+  fullName.vb: Ouse.Godonia.GodotTopLevelImpl.OnScreenTouch(Godot.InputEventScreenTouch, ULong)
+  name.vb: OnScreenTouch(InputEventScreenTouch, ULong)
+- uid: Ouse.Godonia.GodotTopLevelImpl.OnScreenDrag(Godot.InputEventScreenDrag,System.UInt64)
+  commentId: M:Ouse.Godonia.GodotTopLevelImpl.OnScreenDrag(Godot.InputEventScreenDrag,System.UInt64)
+  id: OnScreenDrag(Godot.InputEventScreenDrag,System.UInt64)
+  parent: Ouse.Godonia.GodotTopLevelImpl
+  langs:
+  - csharp
+  - vb
+  name: OnScreenDrag(InputEventScreenDrag, ulong)
+  nameWithType: GodotTopLevelImpl.OnScreenDrag(InputEventScreenDrag, ulong)
+  fullName: Ouse.Godonia.GodotTopLevelImpl.OnScreenDrag(Godot.InputEventScreenDrag, ulong)
+  type: Method
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public bool OnScreenDrag(InputEventScreenDrag inputEvent, ulong timestamp)
+    parameters:
+    - id: inputEvent
+      type: Godot.InputEventScreenDrag
+    - id: timestamp
+      type: System.UInt64
+    return:
+      type: System.Boolean
+    content.vb: Public Function OnScreenDrag(inputEvent As InputEventScreenDrag, timestamp As ULong) As Boolean
+  overload: Ouse.Godonia.GodotTopLevelImpl.OnScreenDrag*
+  nameWithType.vb: GodotTopLevelImpl.OnScreenDrag(InputEventScreenDrag, ULong)
+  fullName.vb: Ouse.Godonia.GodotTopLevelImpl.OnScreenDrag(Godot.InputEventScreenDrag, ULong)
+  name.vb: OnScreenDrag(InputEventScreenDrag, ULong)
+- uid: Ouse.Godonia.GodotTopLevelImpl.OnKey(Godot.InputEventKey,System.UInt64)
+  commentId: M:Ouse.Godonia.GodotTopLevelImpl.OnKey(Godot.InputEventKey,System.UInt64)
+  id: OnKey(Godot.InputEventKey,System.UInt64)
+  parent: Ouse.Godonia.GodotTopLevelImpl
+  langs:
+  - csharp
+  - vb
+  name: OnKey(InputEventKey, ulong)
+  nameWithType: GodotTopLevelImpl.OnKey(InputEventKey, ulong)
+  fullName: Ouse.Godonia.GodotTopLevelImpl.OnKey(Godot.InputEventKey, ulong)
+  type: Method
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public bool OnKey(InputEventKey inputEvent, ulong timestamp)
+    parameters:
+    - id: inputEvent
+      type: Godot.InputEventKey
+    - id: timestamp
+      type: System.UInt64
+    return:
+      type: System.Boolean
+    content.vb: Public Function OnKey(inputEvent As InputEventKey, timestamp As ULong) As Boolean
+  overload: Ouse.Godonia.GodotTopLevelImpl.OnKey*
+  nameWithType.vb: GodotTopLevelImpl.OnKey(InputEventKey, ULong)
+  fullName.vb: Ouse.Godonia.GodotTopLevelImpl.OnKey(Godot.InputEventKey, ULong)
+  name.vb: OnKey(InputEventKey, ULong)
+- uid: Ouse.Godonia.GodotTopLevelImpl.OnJoypadButton(Godot.InputEventJoypadButton,System.UInt64)
+  commentId: M:Ouse.Godonia.GodotTopLevelImpl.OnJoypadButton(Godot.InputEventJoypadButton,System.UInt64)
+  id: OnJoypadButton(Godot.InputEventJoypadButton,System.UInt64)
+  parent: Ouse.Godonia.GodotTopLevelImpl
+  langs:
+  - csharp
+  - vb
+  name: OnJoypadButton(InputEventJoypadButton, ulong)
+  nameWithType: GodotTopLevelImpl.OnJoypadButton(InputEventJoypadButton, ulong)
+  fullName: Ouse.Godonia.GodotTopLevelImpl.OnJoypadButton(Godot.InputEventJoypadButton, ulong)
+  type: Method
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public bool OnJoypadButton(InputEventJoypadButton inputEvent, ulong timestamp)
+    parameters:
+    - id: inputEvent
+      type: Godot.InputEventJoypadButton
+    - id: timestamp
+      type: System.UInt64
+    return:
+      type: System.Boolean
+    content.vb: Public Function OnJoypadButton(inputEvent As InputEventJoypadButton, timestamp As ULong) As Boolean
+  overload: Ouse.Godonia.GodotTopLevelImpl.OnJoypadButton*
+  nameWithType.vb: GodotTopLevelImpl.OnJoypadButton(InputEventJoypadButton, ULong)
+  fullName.vb: Ouse.Godonia.GodotTopLevelImpl.OnJoypadButton(Godot.InputEventJoypadButton, ULong)
+  name.vb: OnJoypadButton(InputEventJoypadButton, ULong)
+- uid: Ouse.Godonia.GodotTopLevelImpl.OnJoypadMotion(Godot.InputEventJoypadMotion,System.UInt64)
+  commentId: M:Ouse.Godonia.GodotTopLevelImpl.OnJoypadMotion(Godot.InputEventJoypadMotion,System.UInt64)
+  id: OnJoypadMotion(Godot.InputEventJoypadMotion,System.UInt64)
+  parent: Ouse.Godonia.GodotTopLevelImpl
+  langs:
+  - csharp
+  - vb
+  name: OnJoypadMotion(InputEventJoypadMotion, ulong)
+  nameWithType: GodotTopLevelImpl.OnJoypadMotion(InputEventJoypadMotion, ulong)
+  fullName: Ouse.Godonia.GodotTopLevelImpl.OnJoypadMotion(Godot.InputEventJoypadMotion, ulong)
+  type: Method
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public bool OnJoypadMotion(InputEventJoypadMotion inputEvent, ulong timestamp)
+    parameters:
+    - id: inputEvent
+      type: Godot.InputEventJoypadMotion
+    - id: timestamp
+      type: System.UInt64
+    return:
+      type: System.Boolean
+    content.vb: Public Function OnJoypadMotion(inputEvent As InputEventJoypadMotion, timestamp As ULong) As Boolean
+  overload: Ouse.Godonia.GodotTopLevelImpl.OnJoypadMotion*
+  nameWithType.vb: GodotTopLevelImpl.OnJoypadMotion(InputEventJoypadMotion, ULong)
+  fullName.vb: Ouse.Godonia.GodotTopLevelImpl.OnJoypadMotion(Godot.InputEventJoypadMotion, ULong)
+  name.vb: OnJoypadMotion(InputEventJoypadMotion, ULong)
+- uid: Ouse.Godonia.GodotTopLevelImpl.OnLostFocus
+  commentId: M:Ouse.Godonia.GodotTopLevelImpl.OnLostFocus
+  id: OnLostFocus
+  parent: Ouse.Godonia.GodotTopLevelImpl
+  langs:
+  - csharp
+  - vb
+  name: OnLostFocus()
+  nameWithType: GodotTopLevelImpl.OnLostFocus()
+  fullName: Ouse.Godonia.GodotTopLevelImpl.OnLostFocus()
+  type: Method
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public void OnLostFocus()
+    content.vb: Public Sub OnLostFocus()
+  overload: Ouse.Godonia.GodotTopLevelImpl.OnLostFocus*
+- uid: Ouse.Godonia.GodotTopLevelImpl.OnMouseExited(System.UInt64)
+  commentId: M:Ouse.Godonia.GodotTopLevelImpl.OnMouseExited(System.UInt64)
+  id: OnMouseExited(System.UInt64)
+  parent: Ouse.Godonia.GodotTopLevelImpl
+  langs:
+  - csharp
+  - vb
+  name: OnMouseExited(ulong)
+  nameWithType: GodotTopLevelImpl.OnMouseExited(ulong)
+  fullName: Ouse.Godonia.GodotTopLevelImpl.OnMouseExited(ulong)
+  type: Method
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public bool OnMouseExited(ulong timestamp)
+    parameters:
+    - id: timestamp
+      type: System.UInt64
+    return:
+      type: System.Boolean
+    content.vb: Public Function OnMouseExited(timestamp As ULong) As Boolean
+  overload: Ouse.Godonia.GodotTopLevelImpl.OnMouseExited*
+  nameWithType.vb: GodotTopLevelImpl.OnMouseExited(ULong)
+  fullName.vb: Ouse.Godonia.GodotTopLevelImpl.OnMouseExited(ULong)
+  name.vb: OnMouseExited(ULong)
+- uid: Ouse.Godonia.GodotTopLevelImpl.Dispose
+  commentId: M:Ouse.Godonia.GodotTopLevelImpl.Dispose
+  id: Dispose
+  parent: Ouse.Godonia.GodotTopLevelImpl
+  langs:
+  - csharp
+  - vb
+  name: Dispose()
+  nameWithType: GodotTopLevelImpl.Dispose()
+  fullName: Ouse.Godonia.GodotTopLevelImpl.Dispose()
+  type: Method
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  summary: Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.
+  example: []
+  syntax:
+    content: public void Dispose()
+    content.vb: Public Sub Dispose()
+  overload: Ouse.Godonia.GodotTopLevelImpl.Dispose*
+  implements:
+  - System.IDisposable.Dispose
+references:
+- uid: Avalonia.Platform.ITopLevelImpl
+  commentId: T:Avalonia.Platform.ITopLevelImpl
+  parent: Avalonia.Platform
+  isExternal: true
+  name: ITopLevelImpl
+  nameWithType: ITopLevelImpl
+  fullName: Avalonia.Platform.ITopLevelImpl
+- uid: Ouse.Godonia
+  commentId: N:Ouse.Godonia
+  href: Ouse.html
+  name: Ouse.Godonia
+  nameWithType: Ouse.Godonia
+  fullName: Ouse.Godonia
+  spec.csharp:
+  - uid: Ouse
+    name: Ouse
+    href: Ouse.html
+  - name: .
+  - uid: Ouse.Godonia
+    name: Godonia
+    href: Ouse.Godonia.html
+  spec.vb:
+  - uid: Ouse
+    name: Ouse
+    href: Ouse.html
+  - name: .
+  - uid: Ouse.Godonia
+    name: Godonia
+    href: Ouse.Godonia.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: Avalonia.IOptionalFeatureProvider
+  commentId: T:Avalonia.IOptionalFeatureProvider
+  parent: Avalonia
+  isExternal: true
+  name: IOptionalFeatureProvider
+  nameWithType: IOptionalFeatureProvider
+  fullName: Avalonia.IOptionalFeatureProvider
+- uid: System.IDisposable
+  commentId: T:System.IDisposable
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.idisposable
+  name: IDisposable
+  nameWithType: IDisposable
+  fullName: System.IDisposable
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: Avalonia.Platform
+  commentId: N:Avalonia.Platform
+  isExternal: true
+  name: Avalonia.Platform
+  nameWithType: Avalonia.Platform
+  fullName: Avalonia.Platform
+  spec.csharp:
+  - uid: Avalonia
+    name: Avalonia
+    isExternal: true
+  - name: .
+  - uid: Avalonia.Platform
+    name: Platform
+    isExternal: true
+  spec.vb:
+  - uid: Avalonia
+    name: Avalonia
+    isExternal: true
+  - name: .
+  - uid: Avalonia.Platform
+    name: Platform
+    isExternal: true
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: Avalonia
+  commentId: N:Avalonia
+  isExternal: true
+  name: Avalonia
+  nameWithType: Avalonia
+  fullName: Avalonia
+- uid: Ouse.Godonia.GodotTopLevelImpl.RenderScaling*
+  commentId: Overload:Ouse.Godonia.GodotTopLevelImpl.RenderScaling
+  href: Ouse.Godonia.GodotTopLevelImpl.html#Ouse_Godonia_GodotTopLevelImpl_RenderScaling
+  name: RenderScaling
+  nameWithType: GodotTopLevelImpl.RenderScaling
+  fullName: Ouse.Godonia.GodotTopLevelImpl.RenderScaling
+- uid: Avalonia.Platform.ITopLevelImpl.RenderScaling
+  commentId: P:Avalonia.Platform.ITopLevelImpl.RenderScaling
+  parent: Avalonia.Platform.ITopLevelImpl
+  isExternal: true
+  name: RenderScaling
+  nameWithType: ITopLevelImpl.RenderScaling
+  fullName: Avalonia.Platform.ITopLevelImpl.RenderScaling
+- uid: System.Double
+  commentId: T:System.Double
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.double
+  name: double
+  nameWithType: double
+  fullName: double
+  nameWithType.vb: Double
+  fullName.vb: Double
+  name.vb: Double
+- uid: Ouse.Godonia.GodotTopLevelImpl.Compositor*
+  commentId: Overload:Ouse.Godonia.GodotTopLevelImpl.Compositor
+  href: Ouse.Godonia.GodotTopLevelImpl.html#Ouse_Godonia_GodotTopLevelImpl_Compositor
+  name: Compositor
+  nameWithType: GodotTopLevelImpl.Compositor
+  fullName: Ouse.Godonia.GodotTopLevelImpl.Compositor
+- uid: Avalonia.Platform.ITopLevelImpl.Compositor
+  commentId: P:Avalonia.Platform.ITopLevelImpl.Compositor
+  parent: Avalonia.Platform.ITopLevelImpl
+  isExternal: true
+  name: Compositor
+  nameWithType: ITopLevelImpl.Compositor
+  fullName: Avalonia.Platform.ITopLevelImpl.Compositor
+- uid: Avalonia.Rendering.Composition.Compositor
+  commentId: T:Avalonia.Rendering.Composition.Compositor
+  parent: Avalonia.Rendering.Composition
+  isExternal: true
+  name: Compositor
+  nameWithType: Compositor
+  fullName: Avalonia.Rendering.Composition.Compositor
+- uid: Avalonia.Rendering.Composition
+  commentId: N:Avalonia.Rendering.Composition
+  isExternal: true
+  name: Avalonia.Rendering.Composition
+  nameWithType: Avalonia.Rendering.Composition
+  fullName: Avalonia.Rendering.Composition
+  spec.csharp:
+  - uid: Avalonia
+    name: Avalonia
+    isExternal: true
+  - name: .
+  - uid: Avalonia.Rendering
+    name: Rendering
+    isExternal: true
+  - name: .
+  - uid: Avalonia.Rendering.Composition
+    name: Composition
+    isExternal: true
+  spec.vb:
+  - uid: Avalonia
+    name: Avalonia
+    isExternal: true
+  - name: .
+  - uid: Avalonia.Rendering
+    name: Rendering
+    isExternal: true
+  - name: .
+  - uid: Avalonia.Rendering.Composition
+    name: Composition
+    isExternal: true
+- uid: Ouse.Godonia.GodotTopLevelImpl.ClientSize*
+  commentId: Overload:Ouse.Godonia.GodotTopLevelImpl.ClientSize
+  href: Ouse.Godonia.GodotTopLevelImpl.html#Ouse_Godonia_GodotTopLevelImpl_ClientSize
+  name: ClientSize
+  nameWithType: GodotTopLevelImpl.ClientSize
+  fullName: Ouse.Godonia.GodotTopLevelImpl.ClientSize
+- uid: Avalonia.Platform.ITopLevelImpl.ClientSize
+  commentId: P:Avalonia.Platform.ITopLevelImpl.ClientSize
+  parent: Avalonia.Platform.ITopLevelImpl
+  isExternal: true
+  name: ClientSize
+  nameWithType: ITopLevelImpl.ClientSize
+  fullName: Avalonia.Platform.ITopLevelImpl.ClientSize
+- uid: Avalonia.Size
+  commentId: T:Avalonia.Size
+  parent: Avalonia
+  isExternal: true
+  name: Size
+  nameWithType: Size
+  fullName: Avalonia.Size
+- uid: Avalonia.Controls.WindowTransparencyLevel
+  commentId: T:Avalonia.Controls.WindowTransparencyLevel
+  parent: Avalonia.Controls
+  isExternal: true
+  name: WindowTransparencyLevel
+  nameWithType: WindowTransparencyLevel
+  fullName: Avalonia.Controls.WindowTransparencyLevel
+- uid: Ouse.Godonia.GodotTopLevelImpl.TransparencyLevel*
+  commentId: Overload:Ouse.Godonia.GodotTopLevelImpl.TransparencyLevel
+  href: Ouse.Godonia.GodotTopLevelImpl.html#Ouse_Godonia_GodotTopLevelImpl_TransparencyLevel
+  name: TransparencyLevel
+  nameWithType: GodotTopLevelImpl.TransparencyLevel
+  fullName: Ouse.Godonia.GodotTopLevelImpl.TransparencyLevel
+- uid: Avalonia.Platform.ITopLevelImpl.TransparencyLevel
+  commentId: P:Avalonia.Platform.ITopLevelImpl.TransparencyLevel
+  parent: Avalonia.Platform.ITopLevelImpl
+  isExternal: true
+  name: TransparencyLevel
+  nameWithType: ITopLevelImpl.TransparencyLevel
+  fullName: Avalonia.Platform.ITopLevelImpl.TransparencyLevel
+- uid: Avalonia.Controls
+  commentId: N:Avalonia.Controls
+  isExternal: true
+  name: Avalonia.Controls
+  nameWithType: Avalonia.Controls
+  fullName: Avalonia.Controls
+  spec.csharp:
+  - uid: Avalonia
+    name: Avalonia
+    isExternal: true
+  - name: .
+  - uid: Avalonia.Controls
+    name: Controls
+    isExternal: true
+  spec.vb:
+  - uid: Avalonia
+    name: Avalonia
+    isExternal: true
+  - name: .
+  - uid: Avalonia.Controls
+    name: Controls
+    isExternal: true
+- uid: Ouse.Godonia.GodotTopLevelImpl.Paint*
+  commentId: Overload:Ouse.Godonia.GodotTopLevelImpl.Paint
+  href: Ouse.Godonia.GodotTopLevelImpl.html#Ouse_Godonia_GodotTopLevelImpl_Paint
+  name: Paint
+  nameWithType: GodotTopLevelImpl.Paint
+  fullName: Ouse.Godonia.GodotTopLevelImpl.Paint
+- uid: Avalonia.Platform.ITopLevelImpl.Paint
+  commentId: P:Avalonia.Platform.ITopLevelImpl.Paint
+  parent: Avalonia.Platform.ITopLevelImpl
+  isExternal: true
+  name: Paint
+  nameWithType: ITopLevelImpl.Paint
+  fullName: Avalonia.Platform.ITopLevelImpl.Paint
+- uid: System.Action{Avalonia.Rect}
+  commentId: T:System.Action{Avalonia.Rect}
+  parent: System
+  definition: System.Action`1
+  href: https://learn.microsoft.com/dotnet/api/system.action-1
+  name: Action<Rect>
+  nameWithType: Action<Rect>
+  fullName: System.Action<Avalonia.Rect>
+  nameWithType.vb: Action(Of Rect)
+  fullName.vb: System.Action(Of Avalonia.Rect)
+  name.vb: Action(Of Rect)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: <
+  - uid: Avalonia.Rect
+    name: Rect
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Avalonia.Rect
+    name: Rect
+    isExternal: true
+  - name: )
+- uid: System.Action`1
+  commentId: T:System.Action`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.action-1
+  name: Action<T>
+  nameWithType: Action<T>
+  fullName: System.Action<T>
+  nameWithType.vb: Action(Of T)
+  fullName.vb: System.Action(Of T)
+  name.vb: Action(Of T)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T
+  - name: )
+- uid: Ouse.Godonia.GodotTopLevelImpl.Resized*
+  commentId: Overload:Ouse.Godonia.GodotTopLevelImpl.Resized
+  href: Ouse.Godonia.GodotTopLevelImpl.html#Ouse_Godonia_GodotTopLevelImpl_Resized
+  name: Resized
+  nameWithType: GodotTopLevelImpl.Resized
+  fullName: Ouse.Godonia.GodotTopLevelImpl.Resized
+- uid: Avalonia.Platform.ITopLevelImpl.Resized
+  commentId: P:Avalonia.Platform.ITopLevelImpl.Resized
+  parent: Avalonia.Platform.ITopLevelImpl
+  isExternal: true
+  name: Resized
+  nameWithType: ITopLevelImpl.Resized
+  fullName: Avalonia.Platform.ITopLevelImpl.Resized
+- uid: System.Action{Avalonia.Size,Avalonia.Controls.WindowResizeReason}
+  commentId: T:System.Action{Avalonia.Size,Avalonia.Controls.WindowResizeReason}
+  parent: System
+  definition: System.Action`2
+  href: https://learn.microsoft.com/dotnet/api/system.action-2
+  name: Action<Size, WindowResizeReason>
+  nameWithType: Action<Size, WindowResizeReason>
+  fullName: System.Action<Avalonia.Size, Avalonia.Controls.WindowResizeReason>
+  nameWithType.vb: Action(Of Size, WindowResizeReason)
+  fullName.vb: System.Action(Of Avalonia.Size, Avalonia.Controls.WindowResizeReason)
+  name.vb: Action(Of Size, WindowResizeReason)
+  spec.csharp:
+  - uid: System.Action`2
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-2
+  - name: <
+  - uid: Avalonia.Size
+    name: Size
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: Avalonia.Controls.WindowResizeReason
+    name: WindowResizeReason
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`2
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-2
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Avalonia.Size
+    name: Size
+    isExternal: true
+  - name: ','
+  - name: " "
+  - uid: Avalonia.Controls.WindowResizeReason
+    name: WindowResizeReason
+    isExternal: true
+  - name: )
+- uid: System.Action`2
+  commentId: T:System.Action`2
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.action-2
+  name: Action<T1, T2>
+  nameWithType: Action<T1, T2>
+  fullName: System.Action<T1, T2>
+  nameWithType.vb: Action(Of T1, T2)
+  fullName.vb: System.Action(Of T1, T2)
+  name.vb: Action(Of T1, T2)
+  spec.csharp:
+  - uid: System.Action`2
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-2
+  - name: <
+  - name: T1
+  - name: ','
+  - name: " "
+  - name: T2
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`2
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-2
+  - name: (
+  - name: Of
+  - name: " "
+  - name: T1
+  - name: ','
+  - name: " "
+  - name: T2
+  - name: )
+- uid: Ouse.Godonia.GodotTopLevelImpl.Closed*
+  commentId: Overload:Ouse.Godonia.GodotTopLevelImpl.Closed
+  href: Ouse.Godonia.GodotTopLevelImpl.html#Ouse_Godonia_GodotTopLevelImpl_Closed
+  name: Closed
+  nameWithType: GodotTopLevelImpl.Closed
+  fullName: Ouse.Godonia.GodotTopLevelImpl.Closed
+- uid: Avalonia.Platform.ITopLevelImpl.Closed
+  commentId: P:Avalonia.Platform.ITopLevelImpl.Closed
+  parent: Avalonia.Platform.ITopLevelImpl
+  isExternal: true
+  name: Closed
+  nameWithType: ITopLevelImpl.Closed
+  fullName: Avalonia.Platform.ITopLevelImpl.Closed
+- uid: System.Action
+  commentId: T:System.Action
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.action
+  name: Action
+  nameWithType: Action
+  fullName: System.Action
+- uid: Ouse.Godonia.GodotTopLevelImpl.Input*
+  commentId: Overload:Ouse.Godonia.GodotTopLevelImpl.Input
+  href: Ouse.Godonia.GodotTopLevelImpl.html#Ouse_Godonia_GodotTopLevelImpl_Input
+  name: Input
+  nameWithType: GodotTopLevelImpl.Input
+  fullName: Ouse.Godonia.GodotTopLevelImpl.Input
+- uid: Avalonia.Platform.ITopLevelImpl.Input
+  commentId: P:Avalonia.Platform.ITopLevelImpl.Input
+  parent: Avalonia.Platform.ITopLevelImpl
+  isExternal: true
+  name: Input
+  nameWithType: ITopLevelImpl.Input
+  fullName: Avalonia.Platform.ITopLevelImpl.Input
+- uid: System.Action{Avalonia.Input.Raw.RawInputEventArgs}
+  commentId: T:System.Action{Avalonia.Input.Raw.RawInputEventArgs}
+  parent: System
+  definition: System.Action`1
+  href: https://learn.microsoft.com/dotnet/api/system.action-1
+  name: Action<RawInputEventArgs>
+  nameWithType: Action<RawInputEventArgs>
+  fullName: System.Action<Avalonia.Input.Raw.RawInputEventArgs>
+  nameWithType.vb: Action(Of RawInputEventArgs)
+  fullName.vb: System.Action(Of Avalonia.Input.Raw.RawInputEventArgs)
+  name.vb: Action(Of RawInputEventArgs)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: <
+  - uid: Avalonia.Input.Raw.RawInputEventArgs
+    name: RawInputEventArgs
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Avalonia.Input.Raw.RawInputEventArgs
+    name: RawInputEventArgs
+    isExternal: true
+  - name: )
+- uid: Ouse.Godonia.GodotTopLevelImpl.LostFocus*
+  commentId: Overload:Ouse.Godonia.GodotTopLevelImpl.LostFocus
+  href: Ouse.Godonia.GodotTopLevelImpl.html#Ouse_Godonia_GodotTopLevelImpl_LostFocus
+  name: LostFocus
+  nameWithType: GodotTopLevelImpl.LostFocus
+  fullName: Ouse.Godonia.GodotTopLevelImpl.LostFocus
+- uid: Avalonia.Platform.ITopLevelImpl.LostFocus
+  commentId: P:Avalonia.Platform.ITopLevelImpl.LostFocus
+  parent: Avalonia.Platform.ITopLevelImpl
+  isExternal: true
+  name: LostFocus
+  nameWithType: ITopLevelImpl.LostFocus
+  fullName: Avalonia.Platform.ITopLevelImpl.LostFocus
+- uid: Ouse.Godonia.GodotTopLevelImpl.CursorChanged*
+  commentId: Overload:Ouse.Godonia.GodotTopLevelImpl.CursorChanged
+  href: Ouse.Godonia.GodotTopLevelImpl.html#Ouse_Godonia_GodotTopLevelImpl_CursorChanged
+  name: CursorChanged
+  nameWithType: GodotTopLevelImpl.CursorChanged
+  fullName: Ouse.Godonia.GodotTopLevelImpl.CursorChanged
+- uid: System.Action{Avalonia.Platform.ICursorImpl}
+  commentId: T:System.Action{Avalonia.Platform.ICursorImpl}
+  parent: System
+  definition: System.Action`1
+  href: https://learn.microsoft.com/dotnet/api/system.action-1
+  name: Action<ICursorImpl>
+  nameWithType: Action<ICursorImpl>
+  fullName: System.Action<Avalonia.Platform.ICursorImpl>
+  nameWithType.vb: Action(Of ICursorImpl)
+  fullName.vb: System.Action(Of Avalonia.Platform.ICursorImpl)
+  name.vb: Action(Of ICursorImpl)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: <
+  - uid: Avalonia.Platform.ICursorImpl
+    name: ICursorImpl
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Avalonia.Platform.ICursorImpl
+    name: ICursorImpl
+    isExternal: true
+  - name: )
+- uid: Ouse.Godonia.GodotTopLevelImpl.ScalingChanged*
+  commentId: Overload:Ouse.Godonia.GodotTopLevelImpl.ScalingChanged
+  href: Ouse.Godonia.GodotTopLevelImpl.html#Ouse_Godonia_GodotTopLevelImpl_ScalingChanged
+  name: ScalingChanged
+  nameWithType: GodotTopLevelImpl.ScalingChanged
+  fullName: Ouse.Godonia.GodotTopLevelImpl.ScalingChanged
+- uid: Avalonia.Platform.ITopLevelImpl.ScalingChanged
+  commentId: P:Avalonia.Platform.ITopLevelImpl.ScalingChanged
+  parent: Avalonia.Platform.ITopLevelImpl
+  isExternal: true
+  name: ScalingChanged
+  nameWithType: ITopLevelImpl.ScalingChanged
+  fullName: Avalonia.Platform.ITopLevelImpl.ScalingChanged
+- uid: System.Action{System.Double}
+  commentId: T:System.Action{System.Double}
+  parent: System
+  definition: System.Action`1
+  href: https://learn.microsoft.com/dotnet/api/system.action-1
+  name: Action<double>
+  nameWithType: Action<double>
+  fullName: System.Action<double>
+  nameWithType.vb: Action(Of Double)
+  fullName.vb: System.Action(Of Double)
+  name.vb: Action(Of Double)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: <
+  - uid: System.Double
+    name: double
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.double
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Double
+    name: Double
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.double
+  - name: )
+- uid: Ouse.Godonia.GodotTopLevelImpl.TransparencyLevelChanged*
+  commentId: Overload:Ouse.Godonia.GodotTopLevelImpl.TransparencyLevelChanged
+  href: Ouse.Godonia.GodotTopLevelImpl.html#Ouse_Godonia_GodotTopLevelImpl_TransparencyLevelChanged
+  name: TransparencyLevelChanged
+  nameWithType: GodotTopLevelImpl.TransparencyLevelChanged
+  fullName: Ouse.Godonia.GodotTopLevelImpl.TransparencyLevelChanged
+- uid: Avalonia.Platform.ITopLevelImpl.TransparencyLevelChanged
+  commentId: P:Avalonia.Platform.ITopLevelImpl.TransparencyLevelChanged
+  parent: Avalonia.Platform.ITopLevelImpl
+  isExternal: true
+  name: TransparencyLevelChanged
+  nameWithType: ITopLevelImpl.TransparencyLevelChanged
+  fullName: Avalonia.Platform.ITopLevelImpl.TransparencyLevelChanged
+- uid: System.Action{Avalonia.Controls.WindowTransparencyLevel}
+  commentId: T:System.Action{Avalonia.Controls.WindowTransparencyLevel}
+  parent: System
+  definition: System.Action`1
+  href: https://learn.microsoft.com/dotnet/api/system.action-1
+  name: Action<WindowTransparencyLevel>
+  nameWithType: Action<WindowTransparencyLevel>
+  fullName: System.Action<Avalonia.Controls.WindowTransparencyLevel>
+  nameWithType.vb: Action(Of WindowTransparencyLevel)
+  fullName.vb: System.Action(Of Avalonia.Controls.WindowTransparencyLevel)
+  name.vb: Action(Of WindowTransparencyLevel)
+  spec.csharp:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: <
+  - uid: Avalonia.Controls.WindowTransparencyLevel
+    name: WindowTransparencyLevel
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Action`1
+    name: Action
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.action-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Avalonia.Controls.WindowTransparencyLevel
+    name: WindowTransparencyLevel
+    isExternal: true
+  - name: )
+- uid: Ouse.Godonia.GodotTopLevelImpl.#ctor*
+  commentId: Overload:Ouse.Godonia.GodotTopLevelImpl.#ctor
+  href: Ouse.Godonia.GodotTopLevelImpl.html#Ouse_Godonia_GodotTopLevelImpl__ctor_Ouse_Godonia_GodotVkPlatformGraphics_Avalonia_Input_Platform_IClipboard_Avalonia_Rendering_Composition_Compositor_
+  name: GodotTopLevelImpl
+  nameWithType: GodotTopLevelImpl.GodotTopLevelImpl
+  fullName: Ouse.Godonia.GodotTopLevelImpl.GodotTopLevelImpl
+  nameWithType.vb: GodotTopLevelImpl.New
+  fullName.vb: Ouse.Godonia.GodotTopLevelImpl.New
+  name.vb: New
+- uid: Ouse.Godonia.GodotVkPlatformGraphics
+  commentId: T:Ouse.Godonia.GodotVkPlatformGraphics
+  parent: Ouse.Godonia
+  href: Ouse.Godonia.GodotVkPlatformGraphics.html
+  name: GodotVkPlatformGraphics
+  nameWithType: GodotVkPlatformGraphics
+  fullName: Ouse.Godonia.GodotVkPlatformGraphics
+- uid: Avalonia.Input.Platform.IClipboard
+  commentId: T:Avalonia.Input.Platform.IClipboard
+  parent: Avalonia.Input.Platform
+  isExternal: true
+  name: IClipboard
+  nameWithType: IClipboard
+  fullName: Avalonia.Input.Platform.IClipboard
+- uid: Avalonia.Input.Platform
+  commentId: N:Avalonia.Input.Platform
+  isExternal: true
+  name: Avalonia.Input.Platform
+  nameWithType: Avalonia.Input.Platform
+  fullName: Avalonia.Input.Platform
+  spec.csharp:
+  - uid: Avalonia
+    name: Avalonia
+    isExternal: true
+  - name: .
+  - uid: Avalonia.Input
+    name: Input
+    isExternal: true
+  - name: .
+  - uid: Avalonia.Input.Platform
+    name: Platform
+    isExternal: true
+  spec.vb:
+  - uid: Avalonia
+    name: Avalonia
+    isExternal: true
+  - name: .
+  - uid: Avalonia.Input
+    name: Input
+    isExternal: true
+  - name: .
+  - uid: Avalonia.Input.Platform
+    name: Platform
+    isExternal: true
+- uid: Ouse.Godonia.GodotTopLevelImpl.GetGdTexture*
+  commentId: Overload:Ouse.Godonia.GodotTopLevelImpl.GetGdTexture
+  href: Ouse.Godonia.GodotTopLevelImpl.html#Ouse_Godonia_GodotTopLevelImpl_GetGdTexture
+  name: GetGdTexture
+  nameWithType: GodotTopLevelImpl.GetGdTexture
+  fullName: Ouse.Godonia.GodotTopLevelImpl.GetGdTexture
+- uid: Godot.Texture2Drd
+  commentId: T:Godot.Texture2Drd
+  parent: Godot
+  isExternal: true
+  name: Texture2Drd
+  nameWithType: Texture2Drd
+  fullName: Godot.Texture2Drd
+- uid: Godot
+  commentId: N:Godot
+  isExternal: true
+  name: Godot
+  nameWithType: Godot
+  fullName: Godot
+- uid: Ouse.Godonia.GodotTopLevelImpl.SurfaceDrawCount*
+  commentId: Overload:Ouse.Godonia.GodotTopLevelImpl.SurfaceDrawCount
+  href: Ouse.Godonia.GodotTopLevelImpl.html#Ouse_Godonia_GodotTopLevelImpl_SurfaceDrawCount
+  name: SurfaceDrawCount
+  nameWithType: GodotTopLevelImpl.SurfaceDrawCount
+  fullName: Ouse.Godonia.GodotTopLevelImpl.SurfaceDrawCount
+- uid: System.UInt64
+  commentId: T:System.UInt64
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.uint64
+  name: ulong
+  nameWithType: ulong
+  fullName: ulong
+  nameWithType.vb: ULong
+  fullName.vb: ULong
+  name.vb: ULong
+- uid: Ouse.Godonia.GodotTopLevelImpl.SetRenderSize*
+  commentId: Overload:Ouse.Godonia.GodotTopLevelImpl.SetRenderSize
+  href: Ouse.Godonia.GodotTopLevelImpl.html#Ouse_Godonia_GodotTopLevelImpl_SetRenderSize_Avalonia_PixelSize_System_Double_
+  name: SetRenderSize
+  nameWithType: GodotTopLevelImpl.SetRenderSize
+  fullName: Ouse.Godonia.GodotTopLevelImpl.SetRenderSize
+- uid: Avalonia.PixelSize
+  commentId: T:Avalonia.PixelSize
+  parent: Avalonia
+  isExternal: true
+  name: PixelSize
+  nameWithType: PixelSize
+  fullName: Avalonia.PixelSize
+- uid: Ouse.Godonia.GodotTopLevelImpl.OnDraw*
+  commentId: Overload:Ouse.Godonia.GodotTopLevelImpl.OnDraw
+  href: Ouse.Godonia.GodotTopLevelImpl.html#Ouse_Godonia_GodotTopLevelImpl_OnDraw_Avalonia_Rect_
+  name: OnDraw
+  nameWithType: GodotTopLevelImpl.OnDraw
+  fullName: Ouse.Godonia.GodotTopLevelImpl.OnDraw
+- uid: Avalonia.Rect
+  commentId: T:Avalonia.Rect
+  parent: Avalonia
+  isExternal: true
+  name: Rect
+  nameWithType: Rect
+  fullName: Avalonia.Rect
+- uid: Ouse.Godonia.GodotTopLevelImpl.OnMouseMotion*
+  commentId: Overload:Ouse.Godonia.GodotTopLevelImpl.OnMouseMotion
+  href: Ouse.Godonia.GodotTopLevelImpl.html#Ouse_Godonia_GodotTopLevelImpl_OnMouseMotion_Godot_InputEventMouseMotion_System_UInt64_
+  name: OnMouseMotion
+  nameWithType: GodotTopLevelImpl.OnMouseMotion
+  fullName: Ouse.Godonia.GodotTopLevelImpl.OnMouseMotion
+- uid: Godot.InputEventMouseMotion
+  commentId: T:Godot.InputEventMouseMotion
+  parent: Godot
+  isExternal: true
+  name: InputEventMouseMotion
+  nameWithType: InputEventMouseMotion
+  fullName: Godot.InputEventMouseMotion
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: Ouse.Godonia.GodotTopLevelImpl.OnMouseButton*
+  commentId: Overload:Ouse.Godonia.GodotTopLevelImpl.OnMouseButton
+  href: Ouse.Godonia.GodotTopLevelImpl.html#Ouse_Godonia_GodotTopLevelImpl_OnMouseButton_Godot_InputEventMouseButton_System_UInt64_
+  name: OnMouseButton
+  nameWithType: GodotTopLevelImpl.OnMouseButton
+  fullName: Ouse.Godonia.GodotTopLevelImpl.OnMouseButton
+- uid: Godot.InputEventMouseButton
+  commentId: T:Godot.InputEventMouseButton
+  parent: Godot
+  isExternal: true
+  name: InputEventMouseButton
+  nameWithType: InputEventMouseButton
+  fullName: Godot.InputEventMouseButton
+- uid: Ouse.Godonia.GodotTopLevelImpl.OnScreenTouch*
+  commentId: Overload:Ouse.Godonia.GodotTopLevelImpl.OnScreenTouch
+  href: Ouse.Godonia.GodotTopLevelImpl.html#Ouse_Godonia_GodotTopLevelImpl_OnScreenTouch_Godot_InputEventScreenTouch_System_UInt64_
+  name: OnScreenTouch
+  nameWithType: GodotTopLevelImpl.OnScreenTouch
+  fullName: Ouse.Godonia.GodotTopLevelImpl.OnScreenTouch
+- uid: Godot.InputEventScreenTouch
+  commentId: T:Godot.InputEventScreenTouch
+  parent: Godot
+  isExternal: true
+  name: InputEventScreenTouch
+  nameWithType: InputEventScreenTouch
+  fullName: Godot.InputEventScreenTouch
+- uid: Ouse.Godonia.GodotTopLevelImpl.OnScreenDrag*
+  commentId: Overload:Ouse.Godonia.GodotTopLevelImpl.OnScreenDrag
+  href: Ouse.Godonia.GodotTopLevelImpl.html#Ouse_Godonia_GodotTopLevelImpl_OnScreenDrag_Godot_InputEventScreenDrag_System_UInt64_
+  name: OnScreenDrag
+  nameWithType: GodotTopLevelImpl.OnScreenDrag
+  fullName: Ouse.Godonia.GodotTopLevelImpl.OnScreenDrag
+- uid: Godot.InputEventScreenDrag
+  commentId: T:Godot.InputEventScreenDrag
+  parent: Godot
+  isExternal: true
+  name: InputEventScreenDrag
+  nameWithType: InputEventScreenDrag
+  fullName: Godot.InputEventScreenDrag
+- uid: Ouse.Godonia.GodotTopLevelImpl.OnKey*
+  commentId: Overload:Ouse.Godonia.GodotTopLevelImpl.OnKey
+  href: Ouse.Godonia.GodotTopLevelImpl.html#Ouse_Godonia_GodotTopLevelImpl_OnKey_Godot_InputEventKey_System_UInt64_
+  name: OnKey
+  nameWithType: GodotTopLevelImpl.OnKey
+  fullName: Ouse.Godonia.GodotTopLevelImpl.OnKey
+- uid: Godot.InputEventKey
+  commentId: T:Godot.InputEventKey
+  parent: Godot
+  isExternal: true
+  name: InputEventKey
+  nameWithType: InputEventKey
+  fullName: Godot.InputEventKey
+- uid: Ouse.Godonia.GodotTopLevelImpl.OnJoypadButton*
+  commentId: Overload:Ouse.Godonia.GodotTopLevelImpl.OnJoypadButton
+  href: Ouse.Godonia.GodotTopLevelImpl.html#Ouse_Godonia_GodotTopLevelImpl_OnJoypadButton_Godot_InputEventJoypadButton_System_UInt64_
+  name: OnJoypadButton
+  nameWithType: GodotTopLevelImpl.OnJoypadButton
+  fullName: Ouse.Godonia.GodotTopLevelImpl.OnJoypadButton
+- uid: Godot.InputEventJoypadButton
+  commentId: T:Godot.InputEventJoypadButton
+  parent: Godot
+  isExternal: true
+  name: InputEventJoypadButton
+  nameWithType: InputEventJoypadButton
+  fullName: Godot.InputEventJoypadButton
+- uid: Ouse.Godonia.GodotTopLevelImpl.OnJoypadMotion*
+  commentId: Overload:Ouse.Godonia.GodotTopLevelImpl.OnJoypadMotion
+  href: Ouse.Godonia.GodotTopLevelImpl.html#Ouse_Godonia_GodotTopLevelImpl_OnJoypadMotion_Godot_InputEventJoypadMotion_System_UInt64_
+  name: OnJoypadMotion
+  nameWithType: GodotTopLevelImpl.OnJoypadMotion
+  fullName: Ouse.Godonia.GodotTopLevelImpl.OnJoypadMotion
+- uid: Godot.InputEventJoypadMotion
+  commentId: T:Godot.InputEventJoypadMotion
+  parent: Godot
+  isExternal: true
+  name: InputEventJoypadMotion
+  nameWithType: InputEventJoypadMotion
+  fullName: Godot.InputEventJoypadMotion
+- uid: Ouse.Godonia.GodotTopLevelImpl.OnLostFocus*
+  commentId: Overload:Ouse.Godonia.GodotTopLevelImpl.OnLostFocus
+  href: Ouse.Godonia.GodotTopLevelImpl.html#Ouse_Godonia_GodotTopLevelImpl_OnLostFocus
+  name: OnLostFocus
+  nameWithType: GodotTopLevelImpl.OnLostFocus
+  fullName: Ouse.Godonia.GodotTopLevelImpl.OnLostFocus
+- uid: Ouse.Godonia.GodotTopLevelImpl.OnMouseExited*
+  commentId: Overload:Ouse.Godonia.GodotTopLevelImpl.OnMouseExited
+  href: Ouse.Godonia.GodotTopLevelImpl.html#Ouse_Godonia_GodotTopLevelImpl_OnMouseExited_System_UInt64_
+  name: OnMouseExited
+  nameWithType: GodotTopLevelImpl.OnMouseExited
+  fullName: Ouse.Godonia.GodotTopLevelImpl.OnMouseExited
+- uid: Ouse.Godonia.GodotTopLevelImpl.Dispose*
+  commentId: Overload:Ouse.Godonia.GodotTopLevelImpl.Dispose
+  href: Ouse.Godonia.GodotTopLevelImpl.html#Ouse_Godonia_GodotTopLevelImpl_Dispose
+  name: Dispose
+  nameWithType: GodotTopLevelImpl.Dispose
+  fullName: Ouse.Godonia.GodotTopLevelImpl.Dispose
+- uid: System.IDisposable.Dispose
+  commentId: M:System.IDisposable.Dispose
+  parent: System.IDisposable
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.idisposable.dispose
+  name: Dispose()
+  nameWithType: IDisposable.Dispose()
+  fullName: System.IDisposable.Dispose()
+  spec.csharp:
+  - uid: System.IDisposable.Dispose
+    name: Dispose
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.idisposable.dispose
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.IDisposable.Dispose
+    name: Dispose
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.idisposable.dispose
+  - name: (
+  - name: )

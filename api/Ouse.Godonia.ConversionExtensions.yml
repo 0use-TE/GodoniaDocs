@@ -1,0 +1,620 @@
+### YamlMime:ManagedReference
+items:
+- uid: Ouse.Godonia.ConversionExtensions
+  commentId: T:Ouse.Godonia.ConversionExtensions
+  id: ConversionExtensions
+  parent: Ouse.Godonia
+  children:
+  - Ouse.Godonia.ConversionExtensions.ToAvaloniaColor(Godot.Color)
+  - Ouse.Godonia.ConversionExtensions.ToAvaloniaKey(Godot.Key)
+  - Ouse.Godonia.ConversionExtensions.ToAvaloniaPhysicalKey(Godot.Key)
+  - Ouse.Godonia.ConversionExtensions.ToAvaloniaPoint(Godot.Vector2)
+  - Ouse.Godonia.ConversionExtensions.ToAvaloniaSize(Godot.Vector2)
+  - Ouse.Godonia.ConversionExtensions.ToGodotCursorShape(Avalonia.Input.StandardCursorType)
+  langs:
+  - csharp
+  - vb
+  name: ConversionExtensions
+  nameWithType: ConversionExtensions
+  fullName: Ouse.Godonia.ConversionExtensions
+  type: Class
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  summary: Contains extensions methods to convert between Godot and Avalonia types.
+  example: []
+  syntax:
+    content: public static class ConversionExtensions
+    content.vb: Public Module ConversionExtensions
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: Ouse.Godonia.ConversionExtensions.ToAvaloniaKey(Godot.Key)
+  commentId: M:Ouse.Godonia.ConversionExtensions.ToAvaloniaKey(Godot.Key)
+  id: ToAvaloniaKey(Godot.Key)
+  isExtensionMethod: true
+  parent: Ouse.Godonia.ConversionExtensions
+  langs:
+  - csharp
+  - vb
+  name: ToAvaloniaKey(Key)
+  nameWithType: ConversionExtensions.ToAvaloniaKey(Key)
+  fullName: Ouse.Godonia.ConversionExtensions.ToAvaloniaKey(Godot.Key)
+  type: Method
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public static Key ToAvaloniaKey(this Key source)
+    parameters:
+    - id: source
+      type: Godot.Key
+    return:
+      type: Avalonia.Input.Key
+    content.vb: Public Shared Function ToAvaloniaKey(source As Key) As Key
+  overload: Ouse.Godonia.ConversionExtensions.ToAvaloniaKey*
+- uid: Ouse.Godonia.ConversionExtensions.ToAvaloniaPhysicalKey(Godot.Key)
+  commentId: M:Ouse.Godonia.ConversionExtensions.ToAvaloniaPhysicalKey(Godot.Key)
+  id: ToAvaloniaPhysicalKey(Godot.Key)
+  isExtensionMethod: true
+  parent: Ouse.Godonia.ConversionExtensions
+  langs:
+  - csharp
+  - vb
+  name: ToAvaloniaPhysicalKey(Key)
+  nameWithType: ConversionExtensions.ToAvaloniaPhysicalKey(Key)
+  fullName: Ouse.Godonia.ConversionExtensions.ToAvaloniaPhysicalKey(Godot.Key)
+  type: Method
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public static PhysicalKey ToAvaloniaPhysicalKey(this Key source)
+    parameters:
+    - id: source
+      type: Godot.Key
+    return:
+      type: Avalonia.Input.PhysicalKey
+    content.vb: Public Shared Function ToAvaloniaPhysicalKey(source As Key) As PhysicalKey
+  overload: Ouse.Godonia.ConversionExtensions.ToAvaloniaPhysicalKey*
+- uid: Ouse.Godonia.ConversionExtensions.ToAvaloniaSize(Godot.Vector2)
+  commentId: M:Ouse.Godonia.ConversionExtensions.ToAvaloniaSize(Godot.Vector2)
+  id: ToAvaloniaSize(Godot.Vector2)
+  isExtensionMethod: true
+  parent: Ouse.Godonia.ConversionExtensions
+  langs:
+  - csharp
+  - vb
+  name: ToAvaloniaSize(Vector2)
+  nameWithType: ConversionExtensions.ToAvaloniaSize(Vector2)
+  fullName: Ouse.Godonia.ConversionExtensions.ToAvaloniaSize(Godot.Vector2)
+  type: Method
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public static Size ToAvaloniaSize(this Vector2 source)
+    parameters:
+    - id: source
+      type: Godot.Vector2
+    return:
+      type: Avalonia.Size
+    content.vb: Public Shared Function ToAvaloniaSize(source As Vector2) As Size
+  overload: Ouse.Godonia.ConversionExtensions.ToAvaloniaSize*
+- uid: Ouse.Godonia.ConversionExtensions.ToAvaloniaPoint(Godot.Vector2)
+  commentId: M:Ouse.Godonia.ConversionExtensions.ToAvaloniaPoint(Godot.Vector2)
+  id: ToAvaloniaPoint(Godot.Vector2)
+  isExtensionMethod: true
+  parent: Ouse.Godonia.ConversionExtensions
+  langs:
+  - csharp
+  - vb
+  name: ToAvaloniaPoint(Vector2)
+  nameWithType: ConversionExtensions.ToAvaloniaPoint(Vector2)
+  fullName: Ouse.Godonia.ConversionExtensions.ToAvaloniaPoint(Godot.Vector2)
+  type: Method
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public static Point ToAvaloniaPoint(this Vector2 source)
+    parameters:
+    - id: source
+      type: Godot.Vector2
+    return:
+      type: Avalonia.Point
+    content.vb: Public Shared Function ToAvaloniaPoint(source As Vector2) As Point
+  overload: Ouse.Godonia.ConversionExtensions.ToAvaloniaPoint*
+- uid: Ouse.Godonia.ConversionExtensions.ToAvaloniaColor(Godot.Color)
+  commentId: M:Ouse.Godonia.ConversionExtensions.ToAvaloniaColor(Godot.Color)
+  id: ToAvaloniaColor(Godot.Color)
+  isExtensionMethod: true
+  parent: Ouse.Godonia.ConversionExtensions
+  langs:
+  - csharp
+  - vb
+  name: ToAvaloniaColor(Color)
+  nameWithType: ConversionExtensions.ToAvaloniaColor(Color)
+  fullName: Ouse.Godonia.ConversionExtensions.ToAvaloniaColor(Godot.Color)
+  type: Method
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public static Color ToAvaloniaColor(this Color source)
+    parameters:
+    - id: source
+      type: Godot.Color
+    return:
+      type: Avalonia.Media.Color
+    content.vb: Public Shared Function ToAvaloniaColor(source As Color) As Color
+  overload: Ouse.Godonia.ConversionExtensions.ToAvaloniaColor*
+- uid: Ouse.Godonia.ConversionExtensions.ToGodotCursorShape(Avalonia.Input.StandardCursorType)
+  commentId: M:Ouse.Godonia.ConversionExtensions.ToGodotCursorShape(Avalonia.Input.StandardCursorType)
+  id: ToGodotCursorShape(Avalonia.Input.StandardCursorType)
+  isExtensionMethod: true
+  parent: Ouse.Godonia.ConversionExtensions
+  langs:
+  - csharp
+  - vb
+  name: ToGodotCursorShape(StandardCursorType)
+  nameWithType: ConversionExtensions.ToGodotCursorShape(StandardCursorType)
+  fullName: Ouse.Godonia.ConversionExtensions.ToGodotCursorShape(Avalonia.Input.StandardCursorType)
+  type: Method
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia
+  syntax:
+    content: public static Control.CursorShape ToGodotCursorShape(this StandardCursorType source)
+    parameters:
+    - id: source
+      type: Avalonia.Input.StandardCursorType
+    return:
+      type: Godot.Control.CursorShape
+    content.vb: Public Shared Function ToGodotCursorShape(source As StandardCursorType) As Control.CursorShape
+  overload: Ouse.Godonia.ConversionExtensions.ToGodotCursorShape*
+references:
+- uid: Ouse.Godonia
+  commentId: N:Ouse.Godonia
+  href: Ouse.html
+  name: Ouse.Godonia
+  nameWithType: Ouse.Godonia
+  fullName: Ouse.Godonia
+  spec.csharp:
+  - uid: Ouse
+    name: Ouse
+    href: Ouse.html
+  - name: .
+  - uid: Ouse.Godonia
+    name: Godonia
+    href: Ouse.Godonia.html
+  spec.vb:
+  - uid: Ouse
+    name: Ouse
+    href: Ouse.html
+  - name: .
+  - uid: Ouse.Godonia
+    name: Godonia
+    href: Ouse.Godonia.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: Ouse.Godonia.ConversionExtensions.ToAvaloniaKey*
+  commentId: Overload:Ouse.Godonia.ConversionExtensions.ToAvaloniaKey
+  href: Ouse.Godonia.ConversionExtensions.html#Ouse_Godonia_ConversionExtensions_ToAvaloniaKey_Godot_Key_
+  name: ToAvaloniaKey
+  nameWithType: ConversionExtensions.ToAvaloniaKey
+  fullName: Ouse.Godonia.ConversionExtensions.ToAvaloniaKey
+- uid: Godot.Key
+  commentId: T:Godot.Key
+  parent: Godot
+  isExternal: true
+  name: Key
+  nameWithType: Key
+  fullName: Godot.Key
+- uid: Avalonia.Input.Key
+  commentId: T:Avalonia.Input.Key
+  parent: Avalonia.Input
+  isExternal: true
+  name: Key
+  nameWithType: Key
+  fullName: Avalonia.Input.Key
+- uid: Godot
+  commentId: N:Godot
+  isExternal: true
+  name: Godot
+  nameWithType: Godot
+  fullName: Godot
+- uid: Avalonia.Input
+  commentId: N:Avalonia.Input
+  isExternal: true
+  name: Avalonia.Input
+  nameWithType: Avalonia.Input
+  fullName: Avalonia.Input
+  spec.csharp:
+  - uid: Avalonia
+    name: Avalonia
+    isExternal: true
+  - name: .
+  - uid: Avalonia.Input
+    name: Input
+    isExternal: true
+  spec.vb:
+  - uid: Avalonia
+    name: Avalonia
+    isExternal: true
+  - name: .
+  - uid: Avalonia.Input
+    name: Input
+    isExternal: true
+- uid: Ouse.Godonia.ConversionExtensions.ToAvaloniaPhysicalKey*
+  commentId: Overload:Ouse.Godonia.ConversionExtensions.ToAvaloniaPhysicalKey
+  href: Ouse.Godonia.ConversionExtensions.html#Ouse_Godonia_ConversionExtensions_ToAvaloniaPhysicalKey_Godot_Key_
+  name: ToAvaloniaPhysicalKey
+  nameWithType: ConversionExtensions.ToAvaloniaPhysicalKey
+  fullName: Ouse.Godonia.ConversionExtensions.ToAvaloniaPhysicalKey
+- uid: Avalonia.Input.PhysicalKey
+  commentId: T:Avalonia.Input.PhysicalKey
+  parent: Avalonia.Input
+  isExternal: true
+  name: PhysicalKey
+  nameWithType: PhysicalKey
+  fullName: Avalonia.Input.PhysicalKey
+- uid: Ouse.Godonia.ConversionExtensions.ToAvaloniaSize*
+  commentId: Overload:Ouse.Godonia.ConversionExtensions.ToAvaloniaSize
+  href: Ouse.Godonia.ConversionExtensions.html#Ouse_Godonia_ConversionExtensions_ToAvaloniaSize_Godot_Vector2_
+  name: ToAvaloniaSize
+  nameWithType: ConversionExtensions.ToAvaloniaSize
+  fullName: Ouse.Godonia.ConversionExtensions.ToAvaloniaSize
+- uid: Godot.Vector2
+  commentId: T:Godot.Vector2
+  parent: Godot
+  isExternal: true
+  name: Vector2
+  nameWithType: Vector2
+  fullName: Godot.Vector2
+- uid: Avalonia.Size
+  commentId: T:Avalonia.Size
+  parent: Avalonia
+  isExternal: true
+  name: Size
+  nameWithType: Size
+  fullName: Avalonia.Size
+- uid: Avalonia
+  commentId: N:Avalonia
+  isExternal: true
+  name: Avalonia
+  nameWithType: Avalonia
+  fullName: Avalonia
+- uid: Ouse.Godonia.ConversionExtensions.ToAvaloniaPoint*
+  commentId: Overload:Ouse.Godonia.ConversionExtensions.ToAvaloniaPoint
+  href: Ouse.Godonia.ConversionExtensions.html#Ouse_Godonia_ConversionExtensions_ToAvaloniaPoint_Godot_Vector2_
+  name: ToAvaloniaPoint
+  nameWithType: ConversionExtensions.ToAvaloniaPoint
+  fullName: Ouse.Godonia.ConversionExtensions.ToAvaloniaPoint
+- uid: Avalonia.Point
+  commentId: T:Avalonia.Point
+  parent: Avalonia
+  isExternal: true
+  name: Point
+  nameWithType: Point
+  fullName: Avalonia.Point
+- uid: Ouse.Godonia.ConversionExtensions.ToAvaloniaColor*
+  commentId: Overload:Ouse.Godonia.ConversionExtensions.ToAvaloniaColor
+  href: Ouse.Godonia.ConversionExtensions.html#Ouse_Godonia_ConversionExtensions_ToAvaloniaColor_Godot_Color_
+  name: ToAvaloniaColor
+  nameWithType: ConversionExtensions.ToAvaloniaColor
+  fullName: Ouse.Godonia.ConversionExtensions.ToAvaloniaColor
+- uid: Godot.Color
+  commentId: T:Godot.Color
+  parent: Godot
+  isExternal: true
+  name: Color
+  nameWithType: Color
+  fullName: Godot.Color
+- uid: Avalonia.Media.Color
+  commentId: T:Avalonia.Media.Color
+  parent: Avalonia.Media
+  isExternal: true
+  name: Color
+  nameWithType: Color
+  fullName: Avalonia.Media.Color
+- uid: Avalonia.Media
+  commentId: N:Avalonia.Media
+  isExternal: true
+  name: Avalonia.Media
+  nameWithType: Avalonia.Media
+  fullName: Avalonia.Media
+  spec.csharp:
+  - uid: Avalonia
+    name: Avalonia
+    isExternal: true
+  - name: .
+  - uid: Avalonia.Media
+    name: Media
+    isExternal: true
+  spec.vb:
+  - uid: Avalonia
+    name: Avalonia
+    isExternal: true
+  - name: .
+  - uid: Avalonia.Media
+    name: Media
+    isExternal: true
+- uid: Ouse.Godonia.ConversionExtensions.ToGodotCursorShape*
+  commentId: Overload:Ouse.Godonia.ConversionExtensions.ToGodotCursorShape
+  href: Ouse.Godonia.ConversionExtensions.html#Ouse_Godonia_ConversionExtensions_ToGodotCursorShape_Avalonia_Input_StandardCursorType_
+  name: ToGodotCursorShape
+  nameWithType: ConversionExtensions.ToGodotCursorShape
+  fullName: Ouse.Godonia.ConversionExtensions.ToGodotCursorShape
+- uid: Avalonia.Input.StandardCursorType
+  commentId: T:Avalonia.Input.StandardCursorType
+  parent: Avalonia.Input
+  isExternal: true
+  name: StandardCursorType
+  nameWithType: StandardCursorType
+  fullName: Avalonia.Input.StandardCursorType
+- uid: Godot.Control.CursorShape
+  commentId: T:Godot.Control.CursorShape
+  parent: Godot
+  isExternal: true
+  name: Control.CursorShape
+  nameWithType: Control.CursorShape
+  fullName: Godot.Control.CursorShape
+  spec.csharp:
+  - uid: Godot.Control
+    name: Control
+    isExternal: true
+  - name: .
+  - uid: Godot.Control.CursorShape
+    name: CursorShape
+    isExternal: true
+  spec.vb:
+  - uid: Godot.Control
+    name: Control
+    isExternal: true
+  - name: .
+  - uid: Godot.Control.CursorShape
+    name: CursorShape
+    isExternal: true

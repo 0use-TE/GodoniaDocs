@@ -1,0 +1,579 @@
+### YamlMime:ManagedReference
+items:
+- uid: Ouse.Godonia.Input.RawJoypadButtonEventArgs
+  commentId: T:Ouse.Godonia.Input.RawJoypadButtonEventArgs
+  id: RawJoypadButtonEventArgs
+  parent: Ouse.Godonia.Input
+  children:
+  - Ouse.Godonia.Input.RawJoypadButtonEventArgs.#ctor(Ouse.Godonia.Input.IJoypadDevice,System.UInt64,Avalonia.Input.IInputRoot,Ouse.Godonia.Input.RawJoypadButtonEventType,Godot.JoyButton)
+  - Ouse.Godonia.Input.RawJoypadButtonEventArgs.Button
+  - Ouse.Godonia.Input.RawJoypadButtonEventArgs.Device
+  - Ouse.Godonia.Input.RawJoypadButtonEventArgs.Type
+  langs:
+  - csharp
+  - vb
+  name: RawJoypadButtonEventArgs
+  nameWithType: RawJoypadButtonEventArgs
+  fullName: Ouse.Godonia.Input.RawJoypadButtonEventArgs
+  type: Class
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia.Input
+  summary: Represents raw input event arguments related to a joypad button.
+  example: []
+  syntax:
+    content: 'public class RawJoypadButtonEventArgs : RawInputEventArgs'
+    content.vb: Public Class RawJoypadButtonEventArgs Inherits RawInputEventArgs
+  inheritance:
+  - System.Object
+  - System.EventArgs
+  - Avalonia.Input.Raw.RawInputEventArgs
+  inheritedMembers:
+  - Avalonia.Input.Raw.RawInputEventArgs.Root
+  - Avalonia.Input.Raw.RawInputEventArgs.Handled
+  - Avalonia.Input.Raw.RawInputEventArgs.Timestamp
+  - System.EventArgs.Empty
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: Ouse.Godonia.Input.RawJoypadButtonEventArgs.Device
+  commentId: P:Ouse.Godonia.Input.RawJoypadButtonEventArgs.Device
+  id: Device
+  parent: Ouse.Godonia.Input.RawJoypadButtonEventArgs
+  langs:
+  - csharp
+  - vb
+  name: Device
+  nameWithType: RawJoypadButtonEventArgs.Device
+  fullName: Ouse.Godonia.Input.RawJoypadButtonEventArgs.Device
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia.Input
+  summary: Gets the associated device.
+  example: []
+  syntax:
+    content: public IJoypadDevice Device { get; }
+    parameters: []
+    return:
+      type: Ouse.Godonia.Input.IJoypadDevice
+    content.vb: Public ReadOnly Property Device As IJoypadDevice
+  overload: Ouse.Godonia.Input.RawJoypadButtonEventArgs.Device*
+- uid: Ouse.Godonia.Input.RawJoypadButtonEventArgs.Type
+  commentId: P:Ouse.Godonia.Input.RawJoypadButtonEventArgs.Type
+  id: Type
+  parent: Ouse.Godonia.Input.RawJoypadButtonEventArgs
+  langs:
+  - csharp
+  - vb
+  name: Type
+  nameWithType: RawJoypadButtonEventArgs.Type
+  fullName: Ouse.Godonia.Input.RawJoypadButtonEventArgs.Type
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia.Input
+  summary: Gets whether the button is pressed or released.
+  example: []
+  syntax:
+    content: public RawJoypadButtonEventType Type { get; }
+    parameters: []
+    return:
+      type: Ouse.Godonia.Input.RawJoypadButtonEventType
+    content.vb: Public ReadOnly Property Type As RawJoypadButtonEventType
+  overload: Ouse.Godonia.Input.RawJoypadButtonEventArgs.Type*
+- uid: Ouse.Godonia.Input.RawJoypadButtonEventArgs.Button
+  commentId: P:Ouse.Godonia.Input.RawJoypadButtonEventArgs.Button
+  id: Button
+  parent: Ouse.Godonia.Input.RawJoypadButtonEventArgs
+  langs:
+  - csharp
+  - vb
+  name: Button
+  nameWithType: RawJoypadButtonEventArgs.Button
+  fullName: Ouse.Godonia.Input.RawJoypadButtonEventArgs.Button
+  type: Property
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia.Input
+  summary: Gets the button that was pressed or released.
+  example: []
+  syntax:
+    content: public JoyButton Button { get; }
+    parameters: []
+    return:
+      type: Godot.JoyButton
+    content.vb: Public ReadOnly Property Button As JoyButton
+  overload: Ouse.Godonia.Input.RawJoypadButtonEventArgs.Button*
+- uid: Ouse.Godonia.Input.RawJoypadButtonEventArgs.#ctor(Ouse.Godonia.Input.IJoypadDevice,System.UInt64,Avalonia.Input.IInputRoot,Ouse.Godonia.Input.RawJoypadButtonEventType,Godot.JoyButton)
+  commentId: M:Ouse.Godonia.Input.RawJoypadButtonEventArgs.#ctor(Ouse.Godonia.Input.IJoypadDevice,System.UInt64,Avalonia.Input.IInputRoot,Ouse.Godonia.Input.RawJoypadButtonEventType,Godot.JoyButton)
+  id: '#ctor(Ouse.Godonia.Input.IJoypadDevice,System.UInt64,Avalonia.Input.IInputRoot,Ouse.Godonia.Input.RawJoypadButtonEventType,Godot.JoyButton)'
+  parent: Ouse.Godonia.Input.RawJoypadButtonEventArgs
+  langs:
+  - csharp
+  - vb
+  name: RawJoypadButtonEventArgs(IJoypadDevice, ulong, IInputRoot, RawJoypadButtonEventType, JoyButton)
+  nameWithType: RawJoypadButtonEventArgs.RawJoypadButtonEventArgs(IJoypadDevice, ulong, IInputRoot, RawJoypadButtonEventType, JoyButton)
+  fullName: Ouse.Godonia.Input.RawJoypadButtonEventArgs.RawJoypadButtonEventArgs(Ouse.Godonia.Input.IJoypadDevice, ulong, Avalonia.Input.IInputRoot, Ouse.Godonia.Input.RawJoypadButtonEventType, Godot.JoyButton)
+  type: Constructor
+  assemblies:
+  - Ouse.Godonia
+  namespace: Ouse.Godonia.Input
+  syntax:
+    content: public RawJoypadButtonEventArgs(IJoypadDevice device, ulong timestamp, IInputRoot root, RawJoypadButtonEventType type, JoyButton button)
+    parameters:
+    - id: device
+      type: Ouse.Godonia.Input.IJoypadDevice
+    - id: timestamp
+      type: System.UInt64
+    - id: root
+      type: Avalonia.Input.IInputRoot
+    - id: type
+      type: Ouse.Godonia.Input.RawJoypadButtonEventType
+    - id: button
+      type: Godot.JoyButton
+    content.vb: Public Sub New(device As IJoypadDevice, timestamp As ULong, root As IInputRoot, type As RawJoypadButtonEventType, button As JoyButton)
+  overload: Ouse.Godonia.Input.RawJoypadButtonEventArgs.#ctor*
+  nameWithType.vb: RawJoypadButtonEventArgs.New(IJoypadDevice, ULong, IInputRoot, RawJoypadButtonEventType, JoyButton)
+  fullName.vb: Ouse.Godonia.Input.RawJoypadButtonEventArgs.New(Ouse.Godonia.Input.IJoypadDevice, ULong, Avalonia.Input.IInputRoot, Ouse.Godonia.Input.RawJoypadButtonEventType, Godot.JoyButton)
+  name.vb: New(IJoypadDevice, ULong, IInputRoot, RawJoypadButtonEventType, JoyButton)
+references:
+- uid: Ouse.Godonia.Input
+  commentId: N:Ouse.Godonia.Input
+  href: Ouse.html
+  name: Ouse.Godonia.Input
+  nameWithType: Ouse.Godonia.Input
+  fullName: Ouse.Godonia.Input
+  spec.csharp:
+  - uid: Ouse
+    name: Ouse
+    href: Ouse.html
+  - name: .
+  - uid: Ouse.Godonia
+    name: Godonia
+    href: Ouse.Godonia.html
+  - name: .
+  - uid: Ouse.Godonia.Input
+    name: Input
+    href: Ouse.Godonia.Input.html
+  spec.vb:
+  - uid: Ouse
+    name: Ouse
+    href: Ouse.html
+  - name: .
+  - uid: Ouse.Godonia
+    name: Godonia
+    href: Ouse.Godonia.html
+  - name: .
+  - uid: Ouse.Godonia.Input
+    name: Input
+    href: Ouse.Godonia.Input.html
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.EventArgs
+  commentId: T:System.EventArgs
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.eventargs
+  name: EventArgs
+  nameWithType: EventArgs
+  fullName: System.EventArgs
+- uid: Avalonia.Input.Raw.RawInputEventArgs
+  commentId: T:Avalonia.Input.Raw.RawInputEventArgs
+  parent: Avalonia.Input.Raw
+  isExternal: true
+  name: RawInputEventArgs
+  nameWithType: RawInputEventArgs
+  fullName: Avalonia.Input.Raw.RawInputEventArgs
+- uid: Avalonia.Input.Raw.RawInputEventArgs.Root
+  commentId: P:Avalonia.Input.Raw.RawInputEventArgs.Root
+  parent: Avalonia.Input.Raw.RawInputEventArgs
+  isExternal: true
+  name: Root
+  nameWithType: RawInputEventArgs.Root
+  fullName: Avalonia.Input.Raw.RawInputEventArgs.Root
+- uid: Avalonia.Input.Raw.RawInputEventArgs.Handled
+  commentId: P:Avalonia.Input.Raw.RawInputEventArgs.Handled
+  parent: Avalonia.Input.Raw.RawInputEventArgs
+  isExternal: true
+  name: Handled
+  nameWithType: RawInputEventArgs.Handled
+  fullName: Avalonia.Input.Raw.RawInputEventArgs.Handled
+- uid: Avalonia.Input.Raw.RawInputEventArgs.Timestamp
+  commentId: P:Avalonia.Input.Raw.RawInputEventArgs.Timestamp
+  parent: Avalonia.Input.Raw.RawInputEventArgs
+  isExternal: true
+  name: Timestamp
+  nameWithType: RawInputEventArgs.Timestamp
+  fullName: Avalonia.Input.Raw.RawInputEventArgs.Timestamp
+- uid: System.EventArgs.Empty
+  commentId: F:System.EventArgs.Empty
+  parent: System.EventArgs
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.eventargs.empty
+  name: Empty
+  nameWithType: EventArgs.Empty
+  fullName: System.EventArgs.Empty
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: Avalonia.Input.Raw
+  commentId: N:Avalonia.Input.Raw
+  isExternal: true
+  name: Avalonia.Input.Raw
+  nameWithType: Avalonia.Input.Raw
+  fullName: Avalonia.Input.Raw
+  spec.csharp:
+  - uid: Avalonia
+    name: Avalonia
+    isExternal: true
+  - name: .
+  - uid: Avalonia.Input
+    name: Input
+    isExternal: true
+  - name: .
+  - uid: Avalonia.Input.Raw
+    name: Raw
+    isExternal: true
+  spec.vb:
+  - uid: Avalonia
+    name: Avalonia
+    isExternal: true
+  - name: .
+  - uid: Avalonia.Input
+    name: Input
+    isExternal: true
+  - name: .
+  - uid: Avalonia.Input.Raw
+    name: Raw
+    isExternal: true
+- uid: Ouse.Godonia.Input.RawJoypadButtonEventArgs.Device*
+  commentId: Overload:Ouse.Godonia.Input.RawJoypadButtonEventArgs.Device
+  href: Ouse.Godonia.Input.RawJoypadButtonEventArgs.html#Ouse_Godonia_Input_RawJoypadButtonEventArgs_Device
+  name: Device
+  nameWithType: RawJoypadButtonEventArgs.Device
+  fullName: Ouse.Godonia.Input.RawJoypadButtonEventArgs.Device
+- uid: Ouse.Godonia.Input.IJoypadDevice
+  commentId: T:Ouse.Godonia.Input.IJoypadDevice
+  parent: Ouse.Godonia.Input
+  href: Ouse.Godonia.Input.IJoypadDevice.html
+  name: IJoypadDevice
+  nameWithType: IJoypadDevice
+  fullName: Ouse.Godonia.Input.IJoypadDevice
+- uid: Ouse.Godonia.Input.RawJoypadButtonEventArgs.Type*
+  commentId: Overload:Ouse.Godonia.Input.RawJoypadButtonEventArgs.Type
+  href: Ouse.Godonia.Input.RawJoypadButtonEventArgs.html#Ouse_Godonia_Input_RawJoypadButtonEventArgs_Type
+  name: Type
+  nameWithType: RawJoypadButtonEventArgs.Type
+  fullName: Ouse.Godonia.Input.RawJoypadButtonEventArgs.Type
+- uid: Ouse.Godonia.Input.RawJoypadButtonEventType
+  commentId: T:Ouse.Godonia.Input.RawJoypadButtonEventType
+  parent: Ouse.Godonia.Input
+  href: Ouse.Godonia.Input.RawJoypadButtonEventType.html
+  name: RawJoypadButtonEventType
+  nameWithType: RawJoypadButtonEventType
+  fullName: Ouse.Godonia.Input.RawJoypadButtonEventType
+- uid: Ouse.Godonia.Input.RawJoypadButtonEventArgs.Button*
+  commentId: Overload:Ouse.Godonia.Input.RawJoypadButtonEventArgs.Button
+  href: Ouse.Godonia.Input.RawJoypadButtonEventArgs.html#Ouse_Godonia_Input_RawJoypadButtonEventArgs_Button
+  name: Button
+  nameWithType: RawJoypadButtonEventArgs.Button
+  fullName: Ouse.Godonia.Input.RawJoypadButtonEventArgs.Button
+- uid: Godot.JoyButton
+  commentId: T:Godot.JoyButton
+  parent: Godot
+  isExternal: true
+  name: JoyButton
+  nameWithType: JoyButton
+  fullName: Godot.JoyButton
+- uid: Godot
+  commentId: N:Godot
+  isExternal: true
+  name: Godot
+  nameWithType: Godot
+  fullName: Godot
+- uid: Ouse.Godonia.Input.RawJoypadButtonEventArgs.#ctor*
+  commentId: Overload:Ouse.Godonia.Input.RawJoypadButtonEventArgs.#ctor
+  href: Ouse.Godonia.Input.RawJoypadButtonEventArgs.html#Ouse_Godonia_Input_RawJoypadButtonEventArgs__ctor_Ouse_Godonia_Input_IJoypadDevice_System_UInt64_Avalonia_Input_IInputRoot_Ouse_Godonia_Input_RawJoypadButtonEventType_Godot_JoyButton_
+  name: RawJoypadButtonEventArgs
+  nameWithType: RawJoypadButtonEventArgs.RawJoypadButtonEventArgs
+  fullName: Ouse.Godonia.Input.RawJoypadButtonEventArgs.RawJoypadButtonEventArgs
+  nameWithType.vb: RawJoypadButtonEventArgs.New
+  fullName.vb: Ouse.Godonia.Input.RawJoypadButtonEventArgs.New
+  name.vb: New
+- uid: System.UInt64
+  commentId: T:System.UInt64
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.uint64
+  name: ulong
+  nameWithType: ulong
+  fullName: ulong
+  nameWithType.vb: ULong
+  fullName.vb: ULong
+  name.vb: ULong
+- uid: Avalonia.Input.IInputRoot
+  commentId: T:Avalonia.Input.IInputRoot
+  parent: Avalonia.Input
+  isExternal: true
+  name: IInputRoot
+  nameWithType: IInputRoot
+  fullName: Avalonia.Input.IInputRoot
+- uid: Avalonia.Input
+  commentId: N:Avalonia.Input
+  isExternal: true
+  name: Avalonia.Input
+  nameWithType: Avalonia.Input
+  fullName: Avalonia.Input
+  spec.csharp:
+  - uid: Avalonia
+    name: Avalonia
+    isExternal: true
+  - name: .
+  - uid: Avalonia.Input
+    name: Input
+    isExternal: true
+  spec.vb:
+  - uid: Avalonia
+    name: Avalonia
+    isExternal: true
+  - name: .
+  - uid: Avalonia.Input
+    name: Input
+    isExternal: true
