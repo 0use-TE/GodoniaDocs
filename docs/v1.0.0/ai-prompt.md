@@ -1,19 +1,58 @@
 # AI prompt (for app authors)
 
-Use when asking an AI to build Avalonia UI on top of Godonia:
+Paste this when an AI is implementing Avalonia UI **on top of Godonia** (your game or editor tools). It is not a description of how Godonia itself is maintained.
 
 ```
 You are writing Avalonia 12 UI hosted in Godot 4 via Godonia
-(package/namespace Ouse.Godonia 1.0.0 from the custom editor local nupkg).
+(product Godonia; package/namespace Ouse.Godonia 1.0.0 from the
+custom Godonia editor local nupkg at GodotSharp/Godonia/nupkg — not nuget.org).
 
-Rules:
-- Prefer the Godonia custom Godot editor; new projects restore Ouse.Godonia from GodotSharp/Godonia/nupkg (not nuget.org).
-- Initialize Avalonia once per process with GodotAvalonia.EnsureStarted / EnsureStarted<App>() (do not Shutdown and restart).
-- AvaloniaControl.cs and UiHost.cs must live in the Godot C# project. Ouse.Godonia inserts them on build if missing; never move the types into a class library.
-- Host views with UiHost / CreateRoot(); do not put Godot GrabFocus in Application.
-- Editor docks / MainScreen: separate Microsoft.NET.Sdk plugin projects + godonia_new_plugin manifests; preview via {Game}.Editor.Preview; no GodotObject in plugin assemblies.
+Stack: .NET 10, Godot 4.7 (.NET), Avalonia 12, renderer Vulkan Forward+ or Mobile.
+
+## Lifecycle
+- Initialize Avalonia once per process: Autoload AvaloniaLoader calls
+  GodotAvalonia.EnsureStarted / EnsureStarted<App>(). Do not Shutdown and restart.
+- In the editor (Engine.IsEditorHint()), prefer EnsureStarted() without the game App
+  when the editor host uses EditorAvaloniaApp. In the game, EnsureStarted<App>().
+- GetWindow()?.SetImeActive(true) when text input is needed.
+
+## Host scripts (mandatory)
+- AvaloniaControl.cs and UiHost.cs MUST live in the Godot C# project
+  (same assembly as project.godot; class name = file name).
+- Ouse.Godonia inserts them on dotnet build if missing (GODONIA001). Never move
+  those types into a class library or rely on them only from the NuGet assembly.
+- Host the view with UiHost.CreateRoot(). Do not GrabFocus / GetWindow from Application.
+- Attach UserInterface : UiHost to a full-rect Godot Control.
+
+## Game UI
 - Prefer MVVM (CommunityToolkit.Mvvm) for non-trivial UI.
-- Avalonia does not use Godot ShaderMaterials on controls; use PNG/ImageBrush for art buttons.
-- Empty Avalonia areas can pass input to Godot when CaptureEmptyHits is false.
-- Code may be AI-generated; assume the maintainer will review; keep changes minimal and test in Godot Forward+.
+- Views/*.axaml + ViewModels; theme in App.axaml (Semi or Fluent).
+- Keep Designer.cs (Main + BuildAvaloniaApp) compiling for the Avalonia previewer.
+- Do not put Godot ShaderMaterials on Avalonia controls; use PNG / ImageBrush for art.
+- Empty Avalonia regions can pass input to Godot when CaptureEmptyHits is false.
+- Z-order follows the Godot scene tree / z_index (no extra Avalonia window layer).
+
+## Editor docks / MainScreen
+- Thin EditorPlugin + AvaloniaEditorHost stay in the Godot project (#if TOOLS, [Tool]).
+- Plugin views: separate Microsoft.NET.Sdk projects. Reference Ouse.Godonia only.
+- Do NOT use Avalonia.Desktop / Fluent in plugin csprojs (Preview owns those).
+- Do NOT use Godot.NET.Sdk or GodotObject in plugin assemblies.
+- Do NOT ProjectReference the plugin from the Godot game csproj.
+- Put plugin sources outside the Godot project tree (or Compile Remove).
+- Reload is collectible ALC + host.Control = new page — not a Godot Build.
+- Scaffold with godonia_new_plugin (manifests under addons/godonia_new_plugin/pages/).
+- dockSlot is a dock position (LeftUL, …) or MainScreen.
+- Preview: {Game}.Editor.Preview as startup project for F5 desktop tabs.
+- One shared AvaloniaEditorHost at the Godot project root.
+
+## Input
+- Order: Node._Input → Control._GuiInput (Avalonia host) → Node._UnhandledInput.
+- _Input + SetInputAsHandled() runs BEFORE Avalonia and can steal events.
+
+## Hygiene
+- Keep diffs small and scoped. Match existing naming and folder layout.
+- After UI changes, run in the Godonia editor (Forward+). For editor pages, build
+  the plugin csproj then focus Godot (or F5 Preview).
+- If the editor reports Failed to unload assemblies: fully restart Godot;
+  last resort delete .godot and reopen.
 ```

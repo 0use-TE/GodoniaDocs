@@ -9,7 +9,6 @@
 | 包版本 | **1.0.0** |
 | 包源 | 编辑器本地：`GodotSharp/Godonia/nupkg`（默认不走 nuget.org） |
 
-> **含 AI 辅助代码，不保证稳定性**，请自行测试后再用于正式环境。  
 > 基于 Julien Lebosquain 的 [Estragonia](https://github.com/MrJul/Estragonia)（MIT）。
 
 ## 环境
@@ -135,6 +134,3 @@ public partial class UserInterface : UiHost
 
 若 Avalonia 等库拖住程序集，仍可能出现 **Failed to unload assemblies**。编辑器卡死时：完全重启 Godot；必要则删 `.godot` 再开。
 
-## 声明
-
-本仓库含 AI 辅助改动，请自行验证后再用于正式环境。

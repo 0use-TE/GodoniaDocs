@@ -9,7 +9,6 @@
 | Package version | **1.0.0** |
 | Package feed | Editor-local: `GodotSharp/Godonia/nupkg` (not nuget.org) |
 
-> **AI-assisted codebase.** Stability is **not** guaranteed. Test before shipping.  
 > Based on [Estragonia](https://github.com/MrJul/Estragonia) by Julien Lebosquain (MIT).
 
 ## Requirements
@@ -135,6 +134,3 @@ That sample already contains `AvaloniaControl.cs` and `UiHost.cs`, plus `godonia
 
 You may still see **Failed to unload assemblies** when Avalonia (or other libraries) keep references across rebuilds. If the editor gets stuck: fully restart Godot; if needed, delete `.godot` and reopen.
 
-## Disclaimer
-
-This tree contains AI-assisted changes. Validate before shipping.
